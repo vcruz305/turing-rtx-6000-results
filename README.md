@@ -8,7 +8,7 @@ This repo is the scoreboard. Sister recipe packs stay model-specific:
 - [Qwen3.8-27B-Ada-RTX-6000](https://github.com/vcruz305/Qwen3.8-27B-Ada-RTX-6000) — **different card**, 48 GB Ada
 - [hermes-agentic-bench](https://github.com/vcruz305/hermes-agentic-bench) — the tool-stop harness
 
-**Not Ada. Not Spark. Not Blackwell.** Those numbers do not belong in the tables below.
+**Not Ada. Not Blackwell.** Those numbers do not belong in the tables below.
 
 ## What's in here
 
@@ -112,8 +112,6 @@ Detail: [results/qwen3.8-27b/turing-speed-sweep-20260815.md](results/qwen3.8-27b
 All six sub-24-GiB files loaded `-ngl 999` on this card (`38406d5`, 2026-08-11). Q5_0 at 8K used Q8 KV.
 
 IQ1/IQ2/IQ3 labels are dishonest on this architecture (expert dims 1856/2688 fall back). The mixed 2.47 / 2.97 files are explicit recipes, not stock Q2.
-
-Spark GB10 numbers exist on the Hub card. **They are not this table.**
 
 Raw: [results/nemotron-3.5-lightning-30b-a3b/llama-bench/](results/nemotron-3.5-lightning-30b-a3b/llama-bench/).
 

@@ -7,6 +7,6 @@ A useful row is a measurement on **this card class**, not a model card copy.
 3. Open a PR that adds:
    - `results/<model>/` raw JSON or markdown
    - one README table row with file size, tg128, pp512, commit, date
-4. Keep Ada / Spark / Blackwell in a footnote or a different repo.
+4. Keep Ada / Blackwell in a footnote or a different repo.
 
 Do not overwrite another family's numbers. Do not commit GGUF weights.

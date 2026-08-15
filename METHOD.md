@@ -13,7 +13,7 @@ One card. One stream. No invented rows.
 | Driver (2026-08) | 582.08 |
 | Host | Windows Z8, dual Xeon 6136 |
 
-This is **not** RTX 6000 Ada (48 GB), **not** RTX PRO 6000 Blackwell, **not** DGX Spark GB10.
+This is **not** RTX 6000 Ada (48 GB) and **not** RTX PRO 6000 Blackwell.
 
 ## Decode / prefill (the table in the README)
 
@@ -48,7 +48,7 @@ Hermes tool-stop via [hermes-agentic-bench](https://github.com/vcruz305/hermes-a
 
 ## What we will not add
 
-- Ada, Spark, or Blackwell numbers in a Turing table
+- Ada or Blackwell numbers in a Turing table
 - Balto / SGLang / NVFP4 (this card has no kernels)
 - Speculative ngram scores on a repeated prefix
 - Empty “thinking on” or VRAM rows we did not measure
