@@ -1,0 +1,8 @@
+*.gguf
+*.safetensors
+*.bin
+.env
+*.incomplete
+__pycache__/
+.DS_Store
+Thumbs.db

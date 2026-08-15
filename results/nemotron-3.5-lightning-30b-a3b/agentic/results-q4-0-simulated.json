@@ -1,0 +1,183 @@
+{
+  "model": "agentworld-35b",
+  "base_url": "http://127.0.0.1:8082/v1",
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 20
+  },
+  "tests": {
+    "1_multistep_chaining": {
+      "turn1": {
+        "elapsed_s": 0.69,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "get_capital",
+                "arguments": "{\"country\":\"Japan\"}"
+              },
+              "id": "1qMh8QgbvLXiYB6FakAkeXXeStlgQKlI"
+            }
+          ]
+        },
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 350,
+          "total_tokens": 375,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "turn2": {
+        "elapsed_s": 0.4,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "get_weather",
+                "arguments": "{\"city\":\"Tokyo\"}"
+              },
+              "id": "UMW9u3wu1odJWTOroJa8ZV89CHkzAdpw"
+            }
+          ]
+        },
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 393,
+          "total_tokens": 418,
+          "prompt_tokens_details": {
+            "cached_tokens": 374
+          }
+        }
+      },
+      "turn3": {
+        "elapsed_s": 0.44,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The current weather in Tokyo, the capital of Japan, is **22°C, partly cloudy with a light wind**."
+        },
+        "usage": {
+          "completion_tokens": 26,
+          "prompt_tokens": 445,
+          "total_tokens": 471,
+          "prompt_tokens_details": {
+            "cached_tokens": 417
+          }
+        }
+      }
+    },
+    "2_tool_selection": {
+      "elapsed_s": 0.79,
+      "finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "calculate",
+              "arguments": "{\"expression\":\"847 * 293\"}"
+            },
+            "id": "ePSTRinQLZGYpgRmYoEKBD5ibqi7UNVP"
+          }
+        ]
+      },
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 507,
+        "total_tokens": 538,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "3_error_recovery": {
+      "turn1": {
+        "elapsed_s": 0.6,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I need to read the config.yaml file to find the port number. Let me use the file reading tool."
+        },
+        "usage": {
+          "completion_tokens": 23,
+          "prompt_tokens": 280,
+          "total_tokens": 303,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    },
+    "4_structured_schema": {
+      "elapsed_s": 3.51,
+      "finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": "I need to convert the relative times \"tomorrow from 2pm to 3pm\" into ISO 8601 format. Since the current date is 2025-07-20, tomorrow is 2025-07-21. The meeting is from 2pm to 3pm in the local time zone (I'll assume UTC for simplicity, but the user didn't specify a timezone). I'll use UTC and format as 2025-07-21T14:00:00 and 2025-07-21T15:00:00.\n\nI'll call create_calendar_event with title \"Sprint Planning\", start_time \"2025-07-21T14:00:00\", end_time \"2025-07-21T15:00:00\", attendees [\"alice@co.com\", \"bob@co.com\"], location \"main conference room\".</think>\n",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "create_calendar_event",
+              "arguments": "{\"title\":\"Sprint Planning\",\"start_time\":\"2025-07-21T14:00:00\",\"end_time\":\"2025-07-21T15:00:00\",\"attendees\":[\"alice@co.com\", \"bob@co.com\"],\"location\":\"main conference room\"}"
+            },
+            "id": "m6lzpgWu3mOeku4b25xzrexDmIUJwuip"
+          }
+        ]
+      },
+      "usage": {
+        "completion_tokens": 346,
+        "prompt_tokens": 435,
+        "total_tokens": 781,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "5_coding_fix": {
+      "elapsed_s": 1.14,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The bug is in the slice notation: `items[-n:0]` stops at index 0 (exclusive), so it never includes elements from the end of the list. The fix is to remove the stop index, changing it to `items[-n:]`.\n\n```python\ndef get_last_n_items(items, n):\n    \"\"\"Return the last n items of a list.\"\"\"\n    return items[-n:]\n```"
+      },
+      "usage": {
+        "completion_tokens": 85,
+        "prompt_tokens": 100,
+        "total_tokens": 185,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "6_ambiguous_request": {
+      "elapsed_s": 0.6,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "I’m not sure which file you want to delete. Could you please provide the file path or name?"
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 332,
+        "total_tokens": 354,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  }
+}

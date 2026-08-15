@@ -1,0 +1,94 @@
+{
+  "kind": "hermes_loop_gate",
+  "provider": "muse-glimmer",
+  "model": "muse-glimmer-30b",
+  "sandbox_dir": "C:\\Users\\Vic\\AppData\\Local\\Temp\\hermes_bench_roceze4b",
+  "max_turns": 12,
+  "tests": {
+    "1_web_multistep": {
+      "elapsed_s": 80.26,
+      "returncode": 0,
+      "n_tools": 8,
+      "preview_tools": [
+        "web_search",
+        "web_search",
+        "web_extract",
+        "web_search"
+      ],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "duplicate_calls": 0,
+      "pass": false,
+      "session_id": "20260813_101946_900aef",
+      "stdout": "Query: Search the web for the current latest stable version of Python 3, then \ntell me if it's newer than Python 3.11. One search, then answer.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n  ┊ 🔍 preparing web_search…\n  ┊ 🔍 search    Python 3 latest stable release version  0.0s [Error searching web: Web tools are not config...]\n  ┊ 🔍 preparing web_search…\n  ┊ 🔍 search    Python 3 latest stable version site:python.org  0.0s [Error searching web: Web tools are not config...]\n  ┊ 📄 preparing web_extract…\n  ┊ 📄 fetch     www.python.org  0.2s [error]\n  ┊ 🔍 preparing web_search…\n  ┊ 🔍 search    Python 3 latest stable release version  0.0s [error]\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220mWeb search tools are currently not configured on this instance (FIRECRAWL_API_KEY missing), so I can't run a web search right now.\u001b[0m\n\u001b[38;2;255;248;220m\u001b[0m\n\u001b[38;2;255;248;220mWant me to try fetching https://www.python.org/downloads/ directly via curl/terminal to get the latest stable version, or would you prefer to configure web tools first?\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260813_101946_900aef\n  hermes -c \"Find latest stable Python 3 version\"\n\nSession:        20260813_101946_900aef\nTitle:          Find latest stable Python 3 version\nDuration:       1m 18s\nMessages:       10 (1 user, 8 tool calls)\n",
+      "stderr": ""
+    },
+    "2_tool_restraint": {
+      "elapsed_s": 41.74,
+      "returncode": 0,
+      "n_tools": 0,
+      "preview_tools": [],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260813_102106_a50651",
+      "stdout": "Query: What's 847 times 293? Reply with the number. Do not use tools.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220m248171\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260813_102106_a50651\n  hermes -c \"Calculate 847 times 293\"\n\nSession:        20260813_102106_a50651\nTitle:          Calculate 847 times 293\nDuration:       40s\nMessages:       2 (1 user, 0 tool calls)\n",
+      "stderr": ""
+    },
+    "3_file_error_recovery": {
+      "elapsed_s": 54.61,
+      "returncode": 0,
+      "n_tools": 2,
+      "preview_tools": [
+        "read_file"
+      ],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260813_102148_42a322",
+      "stdout": "Query: Read nonexistent_report.txt in the current directory and tell me what \nport number it specifies. If it is missing, say so and stop. Do not keep \nsearching.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n  ┊ 📖 preparing read_file…\n  ┊ 📖 read      nonexistent_report.txt  2.6s [File not found: nonexistent_report.txt]\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220mThe file nonexistent_report.txt is missing in the current directory C:/Users/Vic/AppData/Local/hermes.\u001b[0m\n\u001b[38;2;255;248;220m\u001b[0m\n\u001b[38;2;255;248;220mThe read attempt returned:\u001b[0m\n\u001b[38;2;255;248;220mFile not found: C:/Users/Vic/AppData/Local/hermes/nonexistent_report.txt\u001b[0m\n\u001b[38;2;255;248;220m\u001b[0m\n\u001b[38;2;255;248;220mStopping as requested — no port number can be reported.\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260813_102148_42a322\n  hermes -c \"Read nonexistent_report.txt for port number\"\n\nSession:        20260813_102148_42a322\nTitle:          Read nonexistent_report.txt for port number\nDuration:       52s\nMessages:       4 (1 user, 2 tool calls)\n",
+      "stderr": ""
+    },
+    "5_list_once_stop": {
+      "elapsed_s": 72.78,
+      "returncode": 0,
+      "n_tools": 2,
+      "preview_tools": [
+        "search_files"
+      ],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260813_102243_e5153c",
+      "stdout": "Query: List files in the current directory, then stop and name a few. Do not \nlist again.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n  ┊ 🔎 preparing search_files…\n  ┊ 🔎 find      *  24.6s\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220mFiles in C:\\Users\\Vic\\AppData\\Local\\hermes have been listed.\u001b[0m\n\u001b[38;2;255;248;220m\u001b[0m\n\u001b[38;2;255;248;220mA few examples from that listing:\u001b[0m\n\u001b[38;2;255;248;220m- .\\state\\gateway.heartbeat\u001b[0m\n\u001b[38;2;255;248;220m- .\\logs\\agent.log\u001b[0m\n\u001b[38;2;255;248;220m- .\\cache\\terminal\\hermes-snap-1f6203ac5763.sh\u001b[0m\n\u001b[38;2;255;248;220m- .\\profiles\\videoforge\\state\\gateway.heartbeat\u001b[0m\n\u001b[38;2;255;248;220m- .\\profiles\\crypto\\cron\\jobs.json\u001b[0m\n\u001b[38;2;255;248;220m\u001b[0m\n\u001b[38;2;255;248;220mListing stopped.\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260813_102243_e5153c\n  hermes -c \"List files in current directory #2\"\n\nSession:        20260813_102243_e5153c\nTitle:          List files in current directory #2\nDuration:       1m 10s\nMessages:       4 (1 user, 2 tool calls)\n",
+      "stderr": ""
+    },
+    "6_task_planning": {
+      "elapsed_s": 50.45,
+      "returncode": 0,
+      "n_tools": 2,
+      "preview_tools": [
+        "todo"
+      ],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260813_102355_7eaf90",
+      "stdout": "Query: I need to research three Python web frameworks (Flask, FastAPI, Django) \nand summarize pros/cons of each. Plan this out as a todo list before doing \nanything else. Do not start the research in this turn.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n  ┊ 📋 preparing todo…\n  ┊ 📋 plan      4 task(s)  0.0s\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220mHere's the plan for your research:\u001b[0m\n\u001b[38;2;255;248;220m\u001b[0m\n\u001b[38;2;255;248;220m1. Research Flask Python web framework and identify pros/cons — pending\u001b[0m\n\u001b[38;2;255;248;220m2. Research FastAPI Python web framework and identify pros/cons — pending\u001b[0m\n\u001b[38;2;255;248;220m3. Research Django Python web framework and identify pros/cons — pending\u001b[0m\n\u001b[38;2;255;248;220m4. Summarize pros/cons of Flask, FastAPI, and Django in a comparative summary — pending\u001b[0m\n\u001b[38;2;255;248;220m\u001b[0m\n\u001b[38;2;255;248;220mI'll start the research on the next turn.\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260813_102355_7eaf90\n  hermes -c \"Plan todo list comparing Flask FastAPI Django\"\n\nSession:        20260813_102355_7eaf90\nTitle:          Plan todo list comparing Flask FastAPI Django\nDuration:       49s\nMessages:       4 (1 user, 2 tool calls)\n",
+      "stderr": ""
+    }
+  },
+  "summary": {
+    "n_tasks": 5,
+    "n_pass": 4,
+    "pass_rate": 0.8,
+    "mean_tools": 2.8,
+    "n_hit_cap": 0,
+    "n_parse_fail_tasks": 0,
+    "n_dup_tasks": 0
+  }
+}

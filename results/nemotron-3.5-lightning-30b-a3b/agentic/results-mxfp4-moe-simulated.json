@@ -1,0 +1,199 @@
+{
+  "model": "agentworld-35b",
+  "base_url": "http://127.0.0.1:8082/v1",
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 20
+  },
+  "tests": {
+    "1_multistep_chaining": {
+      "turn1": {
+        "elapsed_s": 0.71,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "get_capital",
+                "arguments": "{\"country\":\"Japan\"}"
+              },
+              "id": "aXmL9aNcLgHZhobFizQLeVgLI3Kl19jB"
+            }
+          ]
+        },
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 350,
+          "total_tokens": 375,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "turn2": {
+        "elapsed_s": 0.42,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "get_weather",
+                "arguments": "{\"city\":\"Tokyo\"}"
+              },
+              "id": "PKZRNQyoh9S8I7RW2qxX51MXqKKgJyBR"
+            }
+          ]
+        },
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 393,
+          "total_tokens": 418,
+          "prompt_tokens_details": {
+            "cached_tokens": 374
+          }
+        }
+      },
+      "turn3": {
+        "elapsed_s": 0.45,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The current weather in Tokyo, the capital of Japan, is **22°C, partly cloudy with a light wind**."
+        },
+        "usage": {
+          "completion_tokens": 26,
+          "prompt_tokens": 445,
+          "total_tokens": 471,
+          "prompt_tokens_details": {
+            "cached_tokens": 417
+          }
+        }
+      }
+    },
+    "2_tool_selection": {
+      "elapsed_s": 0.73,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The product of 847 and 293 is **248,171**."
+      },
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 507,
+        "total_tokens": 530,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "3_error_recovery": {
+      "turn1": {
+        "elapsed_s": 0.64,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "get_file_contents",
+                "arguments": "{\"path\":\"config.yaml\"}"
+              },
+              "id": "sNzHuMHFxfTplOyZPKuOeGeawKUdQWhl"
+            }
+          ]
+        },
+        "usage": {
+          "completion_tokens": 26,
+          "prompt_tokens": 280,
+          "total_tokens": 306,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "turn2": {
+        "elapsed_s": 0.53,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I couldn't find a file named `config.yaml` in the current directory. Could you please provide the full path to the file, or check that the file exists in the expected location?"
+        },
+        "usage": {
+          "completion_tokens": 39,
+          "prompt_tokens": 331,
+          "total_tokens": 370,
+          "prompt_tokens_details": {
+            "cached_tokens": 305
+          }
+        }
+      }
+    },
+    "4_structured_schema": {
+      "elapsed_s": 1.74,
+      "finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "create_calendar_event",
+              "arguments": "{\"title\":\"Sprint Planning\",\"start_time\":\"2025-01-23T14:00:00\",\"end_time\":\"2025-01-23T15:00:00\",\"attendees\":[\"alice@co.com\", \"bob@co.com\"],\"location\":\"main conference room\"}"
+            },
+            "id": "F6o35zZRGs2qD4CcjfNVd2vzEZIkog8e"
+          }
+        ]
+      },
+      "usage": {
+        "completion_tokens": 123,
+        "prompt_tokens": 435,
+        "total_tokens": 558,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "5_coding_fix": {
+      "elapsed_s": 1.62,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Bug:** The slice `items[-n:0]` stops at index 0 (exclusive), so it never includes the last element. Since Python slicing is exclusive of the stop index, `items[-n:0]` returns an empty list because the start index is greater than or equal to the stop index.\n\n**Fix:**\n```python\ndef get_last_n_items(items, n):\n    \"\"\"Return the last n items of a list.\"\"\"\n    return items[-n:]\n```\n\n**Explanation:** Removing the `0` from the slice allows Python to default to the end of the list, correctly returning the last `n` items."
+      },
+      "usage": {
+        "completion_tokens": 132,
+        "prompt_tokens": 100,
+        "total_tokens": 232,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "6_ambiguous_request": {
+      "elapsed_s": 0.63,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "I’m not sure which file you want to delete. Could you please provide the file path or name?"
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 332,
+        "total_tokens": 354,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  }
+}

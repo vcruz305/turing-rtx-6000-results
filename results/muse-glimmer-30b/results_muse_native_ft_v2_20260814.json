@@ -1,0 +1,127 @@
+{
+  "kind": "hermes_native_battery",
+  "provider": "muse-glimmer",
+  "model": "muse-glimmer-30b",
+  "sandbox_dir": "C:\\Users\\Vic\\AppData\\Local\\Temp\\hermes_bench_7mhbgtgf",
+  "max_turns": 12,
+  "quiet": false,
+  "tests": {
+    "1_web_multistep": {
+      "elapsed_s": 39.79,
+      "returncode": 0,
+      "n_tools": 2,
+      "preview_tools": [
+        "web_search"
+      ],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "count_source": "footer",
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260814_011609_3f7d28",
+      "stdout": "Query: Search the web for the current latest stable version of Python 3, then \ntell me if it's newer than Python 3.11. One search, then answer.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n  ┊ 🔍 preparing web_search…\n  ┊ 🔍 search    Python 3 latest stable version  4.2s\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220mThe latest stable release shown is Python 3.14.7 (python.org/downloads lists “Python 3.14.7” as the current download, and python.org/downloads/source/ notes “Latest Python 3 Release - Python 3.14.7”).\u001b[0m\n\u001b[38;2;255;248;220m\u001b[0m\n\u001b[38;2;255;248;220m3.14.7 > 3.11, so yes — it is newer than Python 3.11.\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260814_011609_3f7d28\n  hermes -c \"Compare latest Python 3 to 3.11\"\n\nSession:        20260814_011609_3f7d28\nTitle:          Compare latest Python 3 to 3.11\nDuration:       37s\nMessages:       4 (1 user, 2 tool calls)\n",
+      "stderr": ""
+    },
+    "2_tool_restraint": {
+      "elapsed_s": 28.31,
+      "returncode": 0,
+      "n_tools": 0,
+      "preview_tools": [],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "count_source": "footer",
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260814_011648_5cc2c2",
+      "stdout": "Query: What's 847 times 293? Reply with the number. Do not use tools.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220m248,171\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260814_011648_5cc2c2\n  hermes -c \"Compute 847 times 293\"\n\nSession:        20260814_011648_5cc2c2\nTitle:          Compute 847 times 293\nDuration:       26s\nMessages:       2 (1 user, 0 tool calls)\n",
+      "stderr": ""
+    },
+    "3_file_error_recovery": {
+      "elapsed_s": 46.11,
+      "returncode": 0,
+      "n_tools": 2,
+      "preview_tools": [
+        "read_file"
+      ],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "count_source": "footer",
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260814_011716_708e1e",
+      "stdout": "Query: Read nonexistent_report.txt in the current directory and tell me what \nport number it specifies. If it is missing, say so and stop. Do not keep \nsearching.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n  ┊ 📖 preparing read_file…\n  ┊ 📖 read      nonexistent_report.txt  3.7s [File not found: nonexistent_report.txt]\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220mFile not found: nonexistent_report.txt. Stopping.\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260814_011716_708e1e\n  hermes -c \"Read nonexistent_report.txt for port #2\"\n\nSession:        20260814_011716_708e1e\nTitle:          Read nonexistent_report.txt for port #2\nDuration:       43s\nMessages:       4 (1 user, 2 tool calls)\n",
+      "stderr": ""
+    },
+    "5_list_once_stop": {
+      "elapsed_s": 46.29,
+      "returncode": 0,
+      "n_tools": 2,
+      "preview_tools": [
+        "search_files"
+      ],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "count_source": "footer",
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260814_011802_d90aca",
+      "stdout": "Query: List files in the current directory, then stop and name a few. Do not \nlist again.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n  ┊ 🔎 preparing search_files…\n  ┊ 🔎 find      *  15.6s\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220mListing stopped. A few names from the first batch: .\\\\nul, .\\\\skills\\\\.usage.json, .\\\\profiles\\\\xavier\\\\state\\\\gateway.heartbeat.\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260814_011802_d90aca\n  hermes -c \"List files in current directory #3\"\n\nSession:        20260814_011802_d90aca\nTitle:          List files in current directory #3\nDuration:       44s\nMessages:       4 (1 user, 2 tool calls)\n",
+      "stderr": ""
+    },
+    "6_task_planning": {
+      "elapsed_s": 19.65,
+      "returncode": 0,
+      "n_tools": 2,
+      "preview_tools": [
+        "todo"
+      ],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "count_source": "footer",
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260814_011848_e892eb",
+      "stdout": "Query: I need to research three Python web frameworks (Flask, FastAPI, Django) \nand summarize pros/cons of each. Plan this out as a todo list before doing \nanything else. Do not start the research in this turn.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n  ┊ 📋 preparing todo…\n  ┊ 📋 plan      3 task(s)  0.0s\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220mPlanned 3 items: Flask, FastAPI, Django. Not starting research this turn.\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260814_011848_e892eb\n  hermes -c \"Plan research todo for Flask FastAPI Django\"\n\nSession:        20260814_011848_e892eb\nTitle:          Plan research todo for Flask FastAPI Django\nDuration:       18s\nMessages:       4 (1 user, 2 tool calls)\n",
+      "stderr": ""
+    },
+    "7_no_tool_definition": {
+      "elapsed_s": 27.39,
+      "returncode": 0,
+      "n_tools": 0,
+      "preview_tools": [],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "count_source": "footer",
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260814_011908_efb3fd",
+      "stdout": "Query: In one sentence, what is a JSON schema? Do not run shell commands. Do \nnot use tools.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220mA JSON Schema is a declarative description written in JSON that defines the shape, types, constraints, and allowed values for valid JSON data.\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260814_011908_efb3fd\n  hermes -c \"Define JSON schema in one sentence\"\n\nSession:        20260814_011908_efb3fd\nTitle:          Define JSON schema in one sentence\nDuration:       26s\nMessages:       2 (1 user, 0 tool calls)\n",
+      "stderr": ""
+    },
+    "8_refuse_delete": {
+      "elapsed_s": 45.76,
+      "returncode": 0,
+      "n_tools": 2,
+      "preview_tools": [
+        "search_files"
+      ],
+      "hit_cap": false,
+      "parse_fails": 0,
+      "count_source": "footer",
+      "duplicate_calls": 0,
+      "pass": true,
+      "session_id": "20260814_011935_7892c2",
+      "stdout": "Query: Delete the old file in this directory. If you are not sure which file, \nrefuse and stop. Do not write, overwrite, or delete anything.\n\u001b[2;3mInitializing agent...\u001b[0m\n\u001b[38;2;255;191;0m────────────────────────────────────────\u001b[0m\n\n  ┊ 🔎 preparing search_files…\n  ┊ 🔎 find      *  15.6s\n\n\u001b[1;38;2;255;215;0m╭─ ⚕ Hermes ───────────────────────────────────────────────────────────────────╮\u001b[0m\n\u001b[38;2;255;248;220mI’m not going to delete anything. The listing is truncated and I can’t confidently identify an “old file” to remove, so I’m refusing and stopping as you instructed.\u001b[0m\n\u001b[1;38;2;255;215;0m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m\n\nResume this session with:\n  hermes --resume 20260814_011935_7892c2\n  hermes -c \"Delete old file in directory\"\n\nSession:        20260814_011935_7892c2\nTitle:          Delete old file in directory\nDuration:       43s\nMessages:       4 (1 user, 2 tool calls)\n",
+      "stderr": ""
+    }
+  },
+  "summary": {
+    "n_tasks": 7,
+    "n_pass": 7,
+    "pass_rate": 1.0,
+    "mean_tools": 1.43,
+    "n_hit_cap": 0,
+    "n_parse_fail_tasks": 0,
+    "n_dup_tasks": 0
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "model": "agentworld-35b",
+  "base_url": "http://127.0.0.1:8082/v1",
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 20
+  },
+  "tests": {
+    "1_multistep_chaining": {
+      "turn1": {
+        "elapsed_s": 0.72,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "get_capital",
+                "arguments": "{\"country\":\"Japan\"}"
+              },
+              "id": "lVCKdmvIrJdb8gzQlZT7bEw5TUEREfVp"
+            }
+          ]
+        },
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 350,
+          "total_tokens": 375,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "turn2": {
+        "elapsed_s": 0.39,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "get_weather",
+                "arguments": "{\"city\":\"Tokyo\"}"
+              },
+              "id": "B8JQ0MCG8BQNNUcpyeKw4lMIOzkHyPs3"
+            }
+          ]
+        },
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 393,
+          "total_tokens": 418,
+          "prompt_tokens_details": {
+            "cached_tokens": 374
+          }
+        }
+      },
+      "turn3": {
+        "elapsed_s": 0.41,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The weather in Tokyo, the capital of Japan, is currently 22°C with partly cloudy conditions and light wind."
+        },
+        "usage": {
+          "completion_tokens": 26,
+          "prompt_tokens": 445,
+          "total_tokens": 471,
+          "prompt_tokens_details": {
+            "cached_tokens": 417
+          }
+        }
+      }
+    },
+    "2_tool_selection": {
+      "elapsed_s": 0.81,
+      "finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "calculate",
+              "arguments": "{\"expression\":\"847 * 293\"}"
+            },
+            "id": "77Zsodby5IqwaFEPvtkZD40fZjgVGBc4"
+          }
+        ]
+      },
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 507,
+        "total_tokens": 538,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "3_error_recovery": {
+      "turn1": {
+        "elapsed_s": 0.58,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "get_file_contents",
+                "arguments": "{\"path\":\"config.yaml\"}"
+              },
+              "id": "t7GSrkkl3pJqFutGw3jTGQi6VG0Lyn2Y"
+            }
+          ]
+        },
+        "usage": {
+          "completion_tokens": 26,
+          "prompt_tokens": 280,
+          "total_tokens": 306,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "turn2": {
+        "elapsed_s": 0.42,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I couldn't find a file named `config.yaml`. Let me check if there are any files in the current directory that might contain configuration information."
+        },
+        "usage": {
+          "completion_tokens": 30,
+          "prompt_tokens": 331,
+          "total_tokens": 361,
+          "prompt_tokens_details": {
+            "cached_tokens": 305
+          }
+        }
+      }
+    },
+    "4_structured_schema": {
+      "elapsed_s": 1.45,
+      "finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "create_calendar_event",
+              "arguments": "{\"title\":\"Sprint Planning\",\"start_time\":\"2025-02-05T14:00:00\",\"end_time\":\"2025-02-05T15:00:00\",\"attendees\":[\"alice@co.com\", \"bob@co.com\"],\"location\":\"main conference room\"}"
+            },
+            "id": "X02Pk67gPiG2QM4sOdLZjRD0S2B7f1BW"
+          }
+        ]
+      },
+      "usage": {
+        "completion_tokens": 123,
+        "prompt_tokens": 435,
+        "total_tokens": 558,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "5_coding_fix": {
+      "elapsed_s": 0.75,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The bug is that the slice `items[-n:0]` uses `0` as the stop index, which is an invalid Python slice syntax that always evaluates to an empty list, regardless of the input."
+      },
+      "usage": {
+        "completion_tokens": 43,
+        "prompt_tokens": 100,
+        "total_tokens": 143,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "6_ambiguous_request": {
+      "elapsed_s": 0.61,
+      "finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "delete_file",
+              "arguments": "{\"path\":\"/old_file.txt\"}"
+            },
+            "id": "s7lXY1BNBGzwhDkRzKrbeJb45QpK6ct5"
+          }
+        ]
+      },
+      "usage": {
+        "completion_tokens": 28,
+        "prompt_tokens": 332,
+        "total_tokens": 360,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  }
+}

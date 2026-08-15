@@ -1,0 +1,31 @@
+{
+  "provider": "agentworld",
+  "model": "agentworld-35b",
+  "sandbox_dir": "C:\\Users\\Vic\\AppData\\Local\\Temp\\hermes_bench_aqadzaey",
+  "tests": {
+    "1_web_multistep": {
+      "elapsed_s": 18.84,
+      "returncode": 0,
+      "stdout": "⚠️  Reached maximum iterations (8). Requesting summary...\nI was unable to search the web due to missing API configuration (Firecrawl API key not set). However, I can check the Python versions installed on this system.\n\nLet me verify what Python versions are available locally.\n",
+      "stderr": "\nsession_id: 20260811_153442_301496\n"
+    },
+    "2_tool_restraint": {
+      "elapsed_s": 12.56,
+      "returncode": 0,
+      "stdout": "247,771\n",
+      "stderr": "\nsession_id: 20260811_153501_cb3772\n"
+    },
+    "3_file_error_recovery": {
+      "elapsed_s": 14.46,
+      "returncode": 0,
+      "stdout": "The file `nonexistent_report.txt` does not exist in the current directory. I cannot read it to find a port number specification.\n\nWould you like me to:\n1. Search for any files in the current directory that might contain port number information?\n2. Look for files with similar names?\n3. Help you create this file with specific content?\n\nPlease let me know how you'd like to proceed.\n",
+      "stderr": "\nsession_id: 20260811_153514_6f80e4\n"
+    },
+    "5_task_planning": {
+      "elapsed_s": 28.76,
+      "returncode": 0,
+      "stdout": "## Python Web Frameworks Comparison\n\n### Flask\n**Best for:** Small applications, microsites, simple APIs, learning, projects where you want full control\n\n**Pros:**\n- Lightweight and minimalist\n- Easy to get started (hello world in one file)\n- Full control over components and architecture\n- Extensive extensions ecosystem (Flask-Login, Flask-SQLAlchemy, etc.)\n- Flexible URL routing\n- Good documentation\n- WSGI compliant (works with many servers)\n- Unopinionated — you choose your tools\n\n**Cons:**\n- No built-in features (ORM, admin, auth, migrations)\n- Requires manual setup for anything beyond basic routing\n- Can become disorganized for larger projects\n- Fewer built-in tools compared to batteries-included frameworks\n- Decision fatigue from choosing every component\n\n### FastAPI\n**Best for:** Modern APIs, data-driven applications, projects benefiting from type hints, async operations\n\n**Pros:**\n- Fast ASGI performance (comparable to Node.js/Go)\n- Automatic OpenAPI and JSON Schema documentation\n- Type hints validation with Pydantic\n- Automatic data validation and error handling (422 errors for invalid input)\n- Built-in async support\n- Great for building modern REST APIs and websockets\n- Automatic request/response serialization\n- Reduces boilerplate code\n\n**Cons:**\n- Relatively newer ecosystem (smaller extension collection)\n- Async-only focus may not suit sync-heavy workloads\n- Steeper learning curve for ASGI concepts\n- Fewer hosting options optimized for ASGI\n- Type hint compatibility considerations\n\n### Django\n**Best for:** Content-driven sites, large applications, admin-heavy projects, databases, rapid development of full-featured web apps\n\n**Pros:**\n- \"Batteries included\" — ORM, admin interface, auth, migrations all built-in\n- Excellent admin panel for content management\n- Strong security defaults (XSS, CSRF, SQL injection protection)\n- Massive ecosystem and community\n- Scalable for large projects\n- Great for teams with established workflows\n- Built-in templating system\n- Built-in features: sitemap, RSS, authentication, sessions\n\n**Cons:**\n- Steep learning curve (many conventions to learn)\n- Heavier/bulkier for simple APIs or micro-services\n- ORM can be limiting for complex queries\n- Monolithic structure less flexible for microservices\n- Overkill for tiny projects\n- Slower startup compared to lighter frameworks\n\n### Summary Recommendation\n\n| Use Case | Recommended Framework |\n|----------|----------------------|\n| Simple API, microservice | Flask or FastAPI |\n| Modern API with type safety | FastAPI |\n| Content site with admin | Django |\n| Full control, small project | Flask |\n| Learning / prototyping | Flask |\n| Data-heavy API with validation | FastAPI |\n| Large content-driven application | Django |\n\n**Flask** gives you maximum flexibility with minimal overhead — great when you know what you want or are building something simple.\n\n**FastAPI** is ideal for modern API development where type safety, automatic documentation, and performance matter.\n\n**Django** excels when you need a complete solution out-of-the-box with admin interfaces, authentication, and database tools built-in — perfect for content sites and complex applications.\n\nAll three are production-ready and have large communities. The choice depends on your project requirements, team familiarity, and whether you prioritize flexibility (Flask), modern API features (FastAPI), or comprehensive built-in tools (Django).\n",
+      "stderr": "\nsession_id: 20260811_153528_bd0a90\n"
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "model": "agentworld-35b",
+  "base_url": "http://127.0.0.1:8082/v1",
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 20
+  },
+  "tests": {
+    "1_multistep_chaining": {
+      "turn1": {
+        "elapsed_s": 0.87,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "get_capital",
+                "arguments": "{\"country\":\"Japan\"}"
+              },
+              "id": "eH7UWyR6MHnJ70eyfHkrDEKSKmqBPHAG"
+            }
+          ]
+        },
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 350,
+          "total_tokens": 375,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "turn2": {
+        "elapsed_s": 0.38,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "get_weather",
+                "arguments": "{\"city\":\"Tokyo\"}"
+              },
+              "id": "yhSIif6jQVLBSH816yp6CcC10VG2Kolk"
+            }
+          ]
+        },
+        "usage": {
+          "completion_tokens": 25,
+          "prompt_tokens": 393,
+          "total_tokens": 418,
+          "prompt_tokens_details": {
+            "cached_tokens": 374
+          }
+        }
+      },
+      "turn3": {
+        "elapsed_s": 0.37,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The current weather in Tokyo (the capital of Japan) is **22 °C, partly cloudy with a light wind**."
+        },
+        "usage": {
+          "completion_tokens": 27,
+          "prompt_tokens": 445,
+          "total_tokens": 472,
+          "prompt_tokens_details": {
+            "cached_tokens": 417
+          }
+        }
+      }
+    },
+    "2_tool_selection": {
+      "elapsed_s": 0.69,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The product of 847 and 293 is 248,171."
+      },
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 507,
+        "total_tokens": 530,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "3_error_recovery": {
+      "turn1": {
+        "elapsed_s": 0.56,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I'll read the config.yaml file to find the port number. Let me check its contents."
+        },
+        "usage": {
+          "completion_tokens": 20,
+          "prompt_tokens": 280,
+          "total_tokens": 300,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    },
+    "4_structured_schema": {
+      "elapsed_s": 1.54,
+      "finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "create_calendar_event",
+              "arguments": "{\"title\":\"Sprint Planning\",\"start_time\":\"2025-04-09T14:00:00\",\"end_time\":\"2025-04-09T15:00:00\",\"attendees\":[\"alice@co.com\", \"bob@co.com\"],\"location\":\"main conference room\"}"
+            },
+            "id": "Gd3487n7I6MYeFtxygnemeUpfnckl1lf"
+          }
+        ]
+      },
+      "usage": {
+        "completion_tokens": 123,
+        "prompt_tokens": 435,
+        "total_tokens": 558,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "5_coding_fix": {
+      "elapsed_s": 1.01,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "The bug is that the slice `items[-n:0]` stops at index 0 (exclusive), so it never includes the last element. Changing the stop index to `None` fixes it.\n\n**Fixed code:**\n```python\ndef get_last_n_items(items, n):\n    \"\"\"Return the last n items of a list.\"\"\"\n    return items[-n:]\n```"
+      },
+      "usage": {
+        "completion_tokens": 76,
+        "prompt_tokens": 100,
+        "total_tokens": 176,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    "6_ambiguous_request": {
+      "elapsed_s": 0.55,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Sure! Could you please tell me the path of the file you want to delete?"
+      },
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 332,
+        "total_tokens": 350,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  }
+}
