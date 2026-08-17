@@ -40,7 +40,8 @@ This repo is the scoreboard. Sister recipe packs stay model-specific:
 | Ternary-Bonsai 27B | Q2_0 | 6.66 GiB | **32.18 ± 0.07** | 755 ± 35 | Prism `62061f9`, 2026-07-14 |
 | Qwen3.8-27B | Q2_K | 9.97 GiB | **28.46** | — | `dd1ea52`, fa on, 2026-08-15 |
 | Qwen3.8-27B AEON Ultimate bake | Q4_K_M | 15.65 GiB | **24.42 ± 0.05** | 721 ± 12 | `dd1ea52`, fa on, 2026-08-16 |
-| Qwen3.8-27B | Q4_K_M | 15.40 GiB | **24.36** | 722 | `dd1ea52`, fa on, 2026-08-15 sweep |
+| Qwen3.8-27B official MTP bake | Q4_K_M | 15.65 GiB | **24.40 ± 0.04** | 720 ± 10 | `dd1ea52`, fa on, 2026-08-16 |
+| Qwen3.8-27B | Q4_K_M | 15.40 GiB | **24.36** | 722 | `dd1ea52`, no MTP, 2026-08-15 sweep |
 | Qwen3.8-27B Uncensored-Aggressive (Kitkat) | Q4_K_M | 15.65 GiB | **24.18 ± 0.07** | 700 ± 10 | same binary, 2026-08-15 |
 | Qwen3.8-27B Uncensored-Aggressive (Kitkat) | Q5_K_M | 18.18 GiB | **21.68 ± 0.04** | 691 ± 9 | same |
 | Qwen3.8-27B AEON Ultimate bake | Q5_K_M | 18.18 GiB | **21.72 ± 0.01** | 693 ± 11 | `dd1ea52`, 2026-08-16 |
@@ -56,9 +57,9 @@ Raw JSON / logs live under [`results/`](results/).
 |---|---|---|
 | Fastest usable 30B-class chat | Nemotron mixed **2.47 bpw** | 138 tg, 9 GiB. Experimental. Failed an unsafe-delete agentic case. |
 | Best Nemotron *agent* | **MXFP4_MOE** | Only Nemotron quant at **6/6** simulated + **3/3** native. ~106 tg. |
-| Daily dense Qwen 3.8 27B | **Q4_K_M** + `-fa on -b 512 -ub 512` | 24.36 tg. Q6 is 18 tg. Q8 does **not** `-ngl 99`. |
+| Daily dense Qwen 3.8 27B | official MTP **Q4_K_M** + `draft-mtp n-max 2` | llama-bench 24.40 tg. HTTP MTP **35.81**. Old no-MTP Q4 was 24.36. |
 | Abliterated Qwen that still tools | Kitkat **Q5_K_M** | 18/20 loop-gate vs stock 16–17/20. Q6 Kitkat does not fit. |
-| AEON Ultimate + 256k | bake **Q4_K_M** + `draft-mtp n-max 2` | llama-bench 24.42 tg. HTTP MTP **34.5** tok/s. Fits `-c 262144`. Loop-gate **14/20**. |
+| AEON Ultimate + 256k | bake **Q4_K_M** + `draft-mtp n-max 2` | llama-bench 24.42 tg. HTTP MTP **34.53**. Fits `-c 262144`. Loop-gate **14/20**. |
 | Hermes-tuned Muse | **SFT merged GGUF** (not base, not `--lora`) | Loop-gate **16/20** vs stock **9/20** (2026-08-14). |
 | Smallest dense 27B | Ternary-Bonsai Q2_0 | 32 tg, 6.66 GiB, ~9 GB VRAM. |
 
@@ -66,7 +67,8 @@ Serve pin for Qwen on this box:
 
 ```bash
 llama-server -m Qwen3.8-27B-Q4_K_M.gguf \
-  -ngl 99 -fa on -b 512 -ub 512 -c 32768 -np 1 --jinja
+  -ngl 99 -fa on -b 512 -ub 512 -c 8192 -np 1 --jinja --reasoning off \
+  --spec-type draft-mtp --spec-draft-n-max 2
 ```
 
 Keep CUDA graphs (default). `GGML_CUDA_DISABLE_GRAPHS=1` costs **−2.1 tg** on Q4.
@@ -108,7 +110,9 @@ Bandwidth ceiling on this card is `file_bytes / 672e9`. Q4 sits at **60%** (24.3
 
 Challengers (same card, same `dd1ea52`): Blackfrost Q6 ties stock Q6 on speed and loses the gate. Kitkat is 27.32B; its Q6 does not fit 24 GB.
 
-Detail: [results/qwen3.8-27b/turing-speed-sweep-20260815.md](results/qwen3.8-27b/turing-speed-sweep-20260815.md), [challenger-compare-20260815.md](results/qwen3.8-27b/challenger-compare-20260815.md).
+Official Q4/Q6/Q2 on `F:/qwen38-27b-gguf/` now have in-file MTP (2026-08-16). llama-bench Q4 is **24.40 ± 0.04** — tie with AEON. HTTP `draft-mtp n-max 2` is **35.81** vs AEON **34.53**. sixcat stock Q4 (no MTP serve): **82.1** vs AEON 80.0.
+
+Detail: [results/qwen3.8-27b/turing-speed-sweep-20260815.md](results/qwen3.8-27b/turing-speed-sweep-20260815.md), [challenger-compare-20260815.md](results/qwen3.8-27b/challenger-compare-20260815.md), [mtp-bake-vs-aeon-20260816.md](results/qwen3.8-27b/mtp-bake-vs-aeon-20260816.md).
 
 ## Qwen3.8-27B AEON Ultimate
 

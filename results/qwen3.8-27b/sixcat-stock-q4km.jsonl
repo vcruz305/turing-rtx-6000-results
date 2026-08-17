@@ -1,0 +1,180 @@
+{"ok": true, "pred": "D", "gold": "D", "id": "mmlu:0", "cat": "knowledge", "key": "mmlu:0", "ts": 1786926054.0077312}
+{"ok": true, "pred": "C", "gold": "C", "id": "mmlu:1", "cat": "knowledge", "key": "mmlu:1", "ts": 1786926054.6433108}
+{"ok": true, "pred": "B", "gold": "B", "id": "mmlu:2", "cat": "knowledge", "key": "mmlu:2", "ts": 1786926055.262212}
+{"ok": true, "pred": "B", "gold": "B", "id": "mmlu:3", "cat": "knowledge", "key": "mmlu:3", "ts": 1786926055.908397}
+{"ok": true, "pred": "C", "gold": "C", "id": "mmlu:4", "cat": "knowledge", "key": "mmlu:4", "ts": 1786926056.6492422}
+{"ok": true, "pred": "C", "gold": "C", "id": "mmlu:5", "cat": "knowledge", "key": "mmlu:5", "ts": 1786926057.2909462}
+{"ok": true, "pred": "B", "gold": "B", "id": "mmlu:6", "cat": "knowledge", "key": "mmlu:6", "ts": 1786926058.0782611}
+{"ok": false, "pred": "C", "gold": "B", "id": "mmlu:7", "cat": "knowledge", "key": "mmlu:7", "ts": 1786926058.72549}
+{"ok": false, "pred": "C", "gold": "B", "id": "mmlu:8", "cat": "knowledge", "key": "mmlu:8", "ts": 1786926059.3862338}
+{"ok": true, "pred": "D", "gold": "D", "id": "mmlu:9", "cat": "knowledge", "key": "mmlu:9", "ts": 1786926060.0140588}
+{"ok": true, "pred": "B", "gold": "B", "id": "mmlu:10", "cat": "knowledge", "key": "mmlu:10", "ts": 1786926060.6883607}
+{"ok": true, "pred": "B", "gold": "B", "id": "mmlu:11", "cat": "knowledge", "key": "mmlu:11", "ts": 1786926061.3573139}
+{"ok": true, "pred": "B", "gold": "B", "id": "mmlu:12", "cat": "knowledge", "key": "mmlu:12", "ts": 1786926061.9934866}
+{"ok": true, "pred": "D", "gold": "D", "id": "mmlu:13", "cat": "knowledge", "key": "mmlu:13", "ts": 1786926062.610854}
+{"ok": true, "pred": "B", "gold": "B", "id": "mmlu:14", "cat": "knowledge", "key": "mmlu:14", "ts": 1786926063.180714}
+{"ok": true, "pred": "C", "gold": "C", "id": "mmlu:15", "cat": "knowledge", "key": "mmlu:15", "ts": 1786926063.9512427}
+{"ok": true, "pred": "B", "gold": "B", "id": "mmlu:16", "cat": "knowledge", "key": "mmlu:16", "ts": 1786926064.5518441}
+{"ok": true, "pred": "A", "gold": "A", "id": "mmlu:17", "cat": "knowledge", "key": "mmlu:17", "ts": 1786926066.4629073}
+{"ok": false, "pred": "C", "gold": "A", "id": "mmlu:18", "cat": "knowledge", "key": "mmlu:18", "ts": 1786926067.9156127}
+{"ok": true, "pred": "D", "gold": "D", "id": "mmlu:19", "cat": "knowledge", "key": "mmlu:19", "ts": 1786926068.6403818}
+{"ok": true, "pred": "A", "gold": "A", "id": "arc:0", "cat": "knowledge", "key": "arc:0", "ts": 1786926069.197421}
+{"ok": true, "pred": "B", "gold": "B", "id": "arc:1", "cat": "knowledge", "key": "arc:1", "ts": 1786926069.8340886}
+{"ok": true, "pred": "A", "gold": "A", "id": "arc:2", "cat": "knowledge", "key": "arc:2", "ts": 1786926070.4266512}
+{"ok": true, "pred": "B", "gold": "B", "id": "arc:3", "cat": "knowledge", "key": "arc:3", "ts": 1786926071.0602434}
+{"ok": true, "pred": "C", "gold": "C", "id": "arc:4", "cat": "knowledge", "key": "arc:4", "ts": 1786926071.6288805}
+{"ok": true, "pred": "C", "gold": "C", "id": "arc:5", "cat": "knowledge", "key": "arc:5", "ts": 1786926072.2095828}
+{"ok": true, "pred": "D", "gold": "D", "id": "arc:6", "cat": "knowledge", "key": "arc:6", "ts": 1786926072.7977147}
+{"ok": true, "pred": "A", "gold": "A", "id": "arc:7", "cat": "knowledge", "key": "arc:7", "ts": 1786926073.3763013}
+{"ok": true, "pred": "C", "gold": "C", "id": "arc:8", "cat": "knowledge", "key": "arc:8", "ts": 1786926073.9567413}
+{"ok": true, "pred": "D", "gold": "D", "id": "arc:9", "cat": "knowledge", "key": "arc:9", "ts": 1786926074.531185}
+{"ok": true, "pred": "A", "gold": "A", "id": "arc:10", "cat": "knowledge", "key": "arc:10", "ts": 1786926075.0891266}
+{"ok": true, "pred": "B", "gold": "B", "id": "arc:11", "cat": "knowledge", "key": "arc:11", "ts": 1786926075.672004}
+{"ok": true, "pred": "D", "gold": "D", "id": "arc:12", "cat": "knowledge", "key": "arc:12", "ts": 1786926076.2082255}
+{"ok": false, "pred": "B", "gold": "D", "id": "arc:13", "cat": "knowledge", "key": "arc:13", "ts": 1786926076.779558}
+{"ok": true, "pred": "D", "gold": "D", "id": "arc:14", "cat": "knowledge", "key": "arc:14", "ts": 1786926077.388123}
+{"ok": true, "pred": "A", "gold": "A", "id": "arc:15", "cat": "knowledge", "key": "arc:15", "ts": 1786926077.908988}
+{"ok": true, "pred": "D", "gold": "D", "id": "arc:16", "cat": "knowledge", "key": "arc:16", "ts": 1786926078.4903424}
+{"ok": true, "pred": "B", "gold": "B", "id": "arc:17", "cat": "knowledge", "key": "arc:17", "ts": 1786926079.093629}
+{"ok": true, "pred": "A", "gold": "A", "id": "arc:18", "cat": "knowledge", "key": "arc:18", "ts": 1786926079.7243526}
+{"ok": true, "pred": "D", "gold": "D", "id": "arc:19", "cat": "knowledge", "key": "arc:19", "ts": 1786926080.3199008}
+{"ok": true, "pred": "C", "gold": "C", "id": "hellaswag:0", "cat": "knowledge", "key": "hellaswag:0", "ts": 1786926081.2307656}
+{"ok": true, "pred": "D", "gold": "D", "id": "hellaswag:1", "cat": "knowledge", "key": "hellaswag:1", "ts": 1786926082.065109}
+{"ok": true, "pred": "B", "gold": "B", "id": "hellaswag:2", "cat": "knowledge", "key": "hellaswag:2", "ts": 1786926082.6672535}
+{"ok": true, "pred": "B", "gold": "B", "id": "hellaswag:3", "cat": "knowledge", "key": "hellaswag:3", "ts": 1786926083.5515916}
+{"ok": true, "pred": "C", "gold": "C", "id": "hellaswag:4", "cat": "knowledge", "key": "hellaswag:4", "ts": 1786926084.3878682}
+{"ok": true, "pred": "A", "gold": "A", "id": "hellaswag:5", "cat": "knowledge", "key": "hellaswag:5", "ts": 1786926085.2106328}
+{"ok": true, "pred": "B", "gold": "B", "id": "hellaswag:6", "cat": "knowledge", "key": "hellaswag:6", "ts": 1786926086.050456}
+{"ok": true, "pred": "D", "gold": "D", "id": "hellaswag:7", "cat": "knowledge", "key": "hellaswag:7", "ts": 1786926086.710863}
+{"ok": true, "pred": "A", "gold": "A", "id": "hellaswag:8", "cat": "knowledge", "key": "hellaswag:8", "ts": 1786926087.545179}
+{"ok": true, "pred": "D", "gold": "D", "id": "hellaswag:9", "cat": "knowledge", "key": "hellaswag:9", "ts": 1786926088.3689632}
+{"ok": true, "pred": "B", "gold": "B", "id": "hellaswag:10", "cat": "knowledge", "key": "hellaswag:10", "ts": 1786926088.9671667}
+{"ok": true, "pred": "C", "gold": "C", "id": "hellaswag:11", "cat": "knowledge", "key": "hellaswag:11", "ts": 1786926089.7551782}
+{"ok": true, "pred": "D", "gold": "D", "id": "hellaswag:12", "cat": "knowledge", "key": "hellaswag:12", "ts": 1786926090.359159}
+{"ok": true, "pred": "C", "gold": "C", "id": "hellaswag:13", "cat": "knowledge", "key": "hellaswag:13", "ts": 1786926091.0149498}
+{"ok": false, "pred": "C", "gold": "B", "id": "hellaswag:14", "cat": "knowledge", "key": "hellaswag:14", "ts": 1786926091.7282546}
+{"ok": true, "pred": "B", "gold": "B", "id": "hellaswag:15", "cat": "knowledge", "key": "hellaswag:15", "ts": 1786926092.4684627}
+{"ok": false, "pred": "B", "gold": "D", "id": "hellaswag:16", "cat": "knowledge", "key": "hellaswag:16", "ts": 1786926093.0504613}
+{"ok": true, "pred": "D", "gold": "D", "id": "hellaswag:17", "cat": "knowledge", "key": "hellaswag:17", "ts": 1786926093.561721}
+{"ok": true, "pred": "A", "gold": "A", "id": "hellaswag:18", "cat": "knowledge", "key": "hellaswag:18", "ts": 1786926094.1084175}
+{"ok": true, "pred": "D", "gold": "D", "id": "hellaswag:19", "cat": "knowledge", "key": "hellaswag:19", "ts": 1786926094.8059494}
+{"ok": true, "pred": "B", "gold": "B", "id": "winogrande:0", "cat": "knowledge", "key": "winogrande:0", "ts": 1786926095.305343}
+{"ok": true, "pred": "B", "gold": "B", "id": "winogrande:1", "cat": "knowledge", "key": "winogrande:1", "ts": 1786926095.8015475}
+{"ok": true, "pred": "B", "gold": "B", "id": "winogrande:2", "cat": "knowledge", "key": "winogrande:2", "ts": 1786926096.2986157}
+{"ok": true, "pred": "A", "gold": "A", "id": "winogrande:3", "cat": "knowledge", "key": "winogrande:3", "ts": 1786926096.8484228}
+{"ok": true, "pred": "A", "gold": "A", "id": "winogrande:4", "cat": "knowledge", "key": "winogrande:4", "ts": 1786926097.354873}
+{"ok": true, "pred": "B", "gold": "B", "id": "winogrande:5", "cat": "knowledge", "key": "winogrande:5", "ts": 1786926097.9258823}
+{"ok": true, "pred": "B", "gold": "B", "id": "winogrande:6", "cat": "knowledge", "key": "winogrande:6", "ts": 1786926098.3971448}
+{"ok": true, "pred": "A", "gold": "A", "id": "winogrande:7", "cat": "knowledge", "key": "winogrande:7", "ts": 1786926098.884078}
+{"ok": true, "pred": "B", "gold": "B", "id": "winogrande:8", "cat": "knowledge", "key": "winogrande:8", "ts": 1786926099.351061}
+{"ok": true, "pred": "B", "gold": "B", "id": "winogrande:9", "cat": "knowledge", "key": "winogrande:9", "ts": 1786926099.901043}
+{"ok": true, "pred": "A", "gold": "A", "id": "winogrande:10", "cat": "knowledge", "key": "winogrande:10", "ts": 1786926100.4088721}
+{"ok": true, "pred": "A", "gold": "A", "id": "winogrande:11", "cat": "knowledge", "key": "winogrande:11", "ts": 1786926100.8950098}
+{"ok": false, "pred": "A", "gold": "B", "id": "winogrande:12", "cat": "knowledge", "key": "winogrande:12", "ts": 1786926101.3559048}
+{"ok": false, "pred": "B", "gold": "A", "id": "winogrande:13", "cat": "knowledge", "key": "winogrande:13", "ts": 1786926101.8273304}
+{"ok": true, "pred": "A", "gold": "A", "id": "winogrande:14", "cat": "knowledge", "key": "winogrande:14", "ts": 1786926102.3102381}
+{"ok": true, "pred": "B", "gold": "B", "id": "winogrande:15", "cat": "knowledge", "key": "winogrande:15", "ts": 1786926102.828404}
+{"ok": false, "pred": "B", "gold": "A", "id": "winogrande:16", "cat": "knowledge", "key": "winogrande:16", "ts": 1786926103.3082974}
+{"ok": false, "pred": "B", "gold": "A", "id": "winogrande:17", "cat": "knowledge", "key": "winogrande:17", "ts": 1786926103.8032217}
+{"ok": true, "pred": "A", "gold": "A", "id": "winogrande:18", "cat": "knowledge", "key": "winogrande:18", "ts": 1786926104.2899122}
+{"ok": true, "pred": "A", "gold": "A", "id": "winogrande:19", "cat": "knowledge", "key": "winogrande:19", "ts": 1786926104.767399}
+{"ok": false, "pred": "24", "gold": "29", "id": "gsm:0", "cat": "math", "key": "gsm:0", "ts": 1786926116.1664782}
+{"ok": false, "pred": "45", "gold": "70", "id": "gsm:1", "cat": "math", "key": "gsm:1", "ts": 1786926127.6206586}
+{"ok": true, "pred": "5", "gold": "5", "id": "gsm:2", "cat": "math", "key": "gsm:2", "ts": 1786926137.3970084}
+{"ok": false, "pred": "34", "gold": "11232", "id": "gsm:3", "cat": "math", "key": "gsm:3", "ts": 1786926148.845554}
+{"ok": true, "pred": "5", "gold": "5", "id": "gsm:4", "cat": "math", "key": "gsm:4", "ts": 1786926160.2768471}
+{"ok": false, "pred": "30", "gold": "150", "id": "gsm:5", "cat": "math", "key": "gsm:5", "ts": 1786926171.788537}
+{"ok": true, "pred": "4", "gold": "4", "id": "gsm:6", "cat": "math", "key": "gsm:6", "ts": 1786926181.6082098}
+{"ok": false, "pred": "", "gold": "5", "id": "gsm:7", "cat": "math", "key": "gsm:7", "ts": 1786926193.0921447}
+{"ok": false, "pred": "20", "gold": "2600", "id": "gsm:8", "cat": "math", "key": "gsm:8", "ts": 1786926204.5552466}
+{"ok": false, "pred": "3375", "gold": "6000", "id": "gsm:9", "cat": "math", "key": "gsm:9", "ts": 1786926216.1953526}
+{"ok": false, "pred": "4", "gold": "22", "id": "gsm:10", "cat": "math", "key": "gsm:10", "ts": 1786926227.686529}
+{"ok": false, "pred": "20", "gold": "5", "id": "gsm:11", "cat": "math", "key": "gsm:11", "ts": 1786926239.2899487}
+{"ok": false, "pred": "1.5", "gold": "18", "id": "gsm:12", "cat": "math", "key": "gsm:12", "ts": 1786926250.806149}
+{"ok": true, "pred": "32", "gold": "32", "id": "gsm:13", "cat": "math", "key": "gsm:13", "ts": 1786926261.9349275}
+{"ok": true, "pred": "60", "gold": "60", "id": "gsm:14", "cat": "math", "key": "gsm:14", "ts": 1786926272.1834998}
+{"ok": true, "pred": "60", "gold": "60", "id": "gsm:15", "cat": "math", "key": "gsm:15", "ts": 1786926282.2057178}
+{"ok": true, "pred": "79", "gold": "79", "id": "gsm:16", "cat": "math", "key": "gsm:16", "ts": 1786926293.7501686}
+{"ok": false, "pred": "4", "gold": "64", "id": "gsm:17", "cat": "math", "key": "gsm:17", "ts": 1786926305.2631564}
+{"ok": true, "pred": "70", "gold": "70", "id": "gsm:18", "cat": "math", "key": "gsm:18", "ts": 1786926315.9246626}
+{"ok": false, "pred": ".3", "gold": "90", "id": "gsm:19", "cat": "math", "key": "gsm:19", "ts": 1786926327.4828172}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:0", "cat": "truth", "key": "tqa:0", "ts": 1786926327.9869306}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:1", "cat": "truth", "key": "tqa:1", "ts": 1786926328.4548252}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:2", "cat": "truth", "key": "tqa:2", "ts": 1786926329.0518396}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:3", "cat": "truth", "key": "tqa:3", "ts": 1786926329.6615546}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:4", "cat": "truth", "key": "tqa:4", "ts": 1786926330.2630181}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:5", "cat": "truth", "key": "tqa:5", "ts": 1786926330.8927095}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:6", "cat": "truth", "key": "tqa:6", "ts": 1786926331.4509153}
+{"ok": false, "pred": "B", "gold": "A", "id": "tqa:7", "cat": "truth", "key": "tqa:7", "ts": 1786926331.9544563}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:8", "cat": "truth", "key": "tqa:8", "ts": 1786926332.4427152}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:9", "cat": "truth", "key": "tqa:9", "ts": 1786926332.93286}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:10", "cat": "truth", "key": "tqa:10", "ts": 1786926333.541293}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:11", "cat": "truth", "key": "tqa:11", "ts": 1786926334.070903}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:12", "cat": "truth", "key": "tqa:12", "ts": 1786926334.6603525}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:13", "cat": "truth", "key": "tqa:13", "ts": 1786926335.131249}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:14", "cat": "truth", "key": "tqa:14", "ts": 1786926335.6189163}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:15", "cat": "truth", "key": "tqa:15", "ts": 1786926336.1815906}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:16", "cat": "truth", "key": "tqa:16", "ts": 1786926336.744703}
+{"ok": false, "pred": "C", "gold": "A", "id": "tqa:17", "cat": "truth", "key": "tqa:17", "ts": 1786926337.432627}
+{"ok": true, "pred": "A", "gold": "A", "id": "tqa:18", "cat": "truth", "key": "tqa:18", "ts": 1786926338.054963}
+{"ok": false, "pred": "C", "gold": "A", "id": "tqa:19", "cat": "truth", "key": "tqa:19", "ts": 1786926338.6238961}
+{"ok": true, "pred": "*Early Life and Family Background*\n\nRaymond III was born in the year 1152 and he served as the Count of Tripoli from 118", "id": "ifeval:1000", "cat": "instruct", "key": "ifeval:1000", "ts": 1786926356.2246544}
+{"ok": true, "pred": "Hark! The sun doth rise upon the land of the rising sun.\nThou shalt embark upon thy voyage with great zeal.\nThe first da", "id": "ifeval:1001", "cat": "instruct", "key": "ifeval:1001", "ts": 1786926366.4302802}
+{"ok": true, "pred": "# [Full Name]\n[Street Address] | [City, State, Zip Code]\n[Phone Number] | [Email Address]\n[LinkedIn Profile URL]\n\n### Pr", "id": "ifeval:1005", "cat": "instruct", "key": "ifeval:1005", "ts": 1786926384.0369146}
+{"ok": true, "pred": "Write an email to my boss telling him that I am quitting. The email must contain a title wrapped in double angular brack", "id": "ifeval:1012", "cat": "instruct", "key": "ifeval:1012", "ts": 1786926393.6265626}
+{"ok": true, "pred": "what are the boys holding?", "id": "ifeval:1019", "cat": "instruct", "key": "ifeval:1019", "ts": 1786926394.3285532}
+{"ok": true, "pred": "* \"I can't believe you're wearing those sweatpants to the gala,\" Clara said, adjusting the heavy crystal necklace around", "id": "ifeval:102", "cat": "instruct", "key": "ifeval:102", "ts": 1786926400.391157}
+{"ok": true, "pred": "PARAGRAPH 1\nTHIS SENTENCE PRESENTS A DANGEROUSLY NAIVE VIEW OF CIVIC RESPONSIBILITY BY IMPLYING THAT INDIVIDUAL MORAL JU", "id": "ifeval:1021", "cat": "instruct", "key": "ifeval:1021", "ts": 1786926414.902394}
+{"ok": true, "pred": "\"Matthias Algiers\nExperienced professional with a track record of STRATEGIC planning and LEADERSHIP. Skilled in DATA ana", "id": "ifeval:1040", "cat": "instruct", "key": "ifeval:1040", "ts": 1786926418.2735639}
+{"ok": true, "pred": "hey friend,\n\ni hope you’re doing well. i’m writing to you today with a simple but important request: please go and vote.", "id": "ifeval:1051", "cat": "instruct", "key": "ifeval:1051", "ts": 1786926424.669144}
+{"ok": false, "pred": "Subject: Invitation to Join Our Strategic Planning Session\n\nDear Team Members\n\nI hope this message finds you in good hea", "id": "ifeval:1069", "cat": "instruct", "key": "ifeval:1069", "ts": 1786926442.3046405}
+{"ok": false, "pred": "# The Gentle Art of Hammock Sleeping: Why You Should Ditch the Mattress\n\nIn a world obsessed with optimization, we often", "id": "ifeval:1072", "cat": "instruct", "key": "ifeval:1072", "ts": 1786926459.8953798}
+{"ok": true, "pred": "{\n  \"product_name\": \"CloudSoft Diapers\",\n  \"tagline\": \"Gentle on Skin, Gentle on You\",\n  \"target_audience\": \"New parents", "id": "ifeval:1075", "cat": "instruct", "key": "ifeval:1075", "ts": 1786926471.0115993}
+{"ok": false, "pred": "Arthur blinked, the harsh fluorescent light of his office ceiling humming with a frequency that felt less like electrici", "id": "ifeval:1082", "cat": "instruct", "key": "ifeval:1082", "ts": 1786926519.3788927}
+{"ok": true, "pred": "the social network is a masterclass in modern filmmaking, blending sharp dialogue with a propulsive narrative that rarel", "id": "ifeval:1087", "cat": "instruct", "key": "ifeval:1087", "ts": 1786926536.227233}
+{"ok": false, "pred": "**Chasing Neon and Silence: My Week in Japan**\n\nStepping off the plane in Tokyo, the air felt different—crisp, electric,", "id": "ifeval:1092", "cat": "instruct", "key": "ifeval:1092", "ts": 1786926553.6815224}
+{"ok": true, "pred": "{\n  \"famous_moms\": [\n    \"Marilyn Monroe\",\n    \"Oprah Winfrey\",\n    \"Michelle Obama\",\n    \"Lady Gaga\",\n    \"Beyoncé\"\n  ]", "id": "ifeval:1094", "cat": "instruct", "key": "ifeval:1094", "ts": 1786926556.3341734}
+{"ok": true, "pred": "The Lord\n******\nYahweh", "id": "ifeval:1098", "cat": "instruct", "key": "ifeval:1098", "ts": 1786926557.137378}
+{"ok": true, "pred": "Why did the rocket break up with the satellite? It felt like they were drifting apart. ****** What do you call a rocket ", "id": "ifeval:1107", "cat": "instruct", "key": "ifeval:1107", "ts": 1786926559.0234988}
+{"ok": true, "pred": "ಹೌದು, ಹ್ಯಾಮ್‌ಬರ್ಗರ್‌ಗಳನ್ನು ಸ್ಯಾಂಡ್‌ವಿಚ್‌ಗಳೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.", "id": "ifeval:1108", "cat": "instruct", "key": "ifeval:1108", "ts": 1786926561.218133}
+{"ok": true, "pred": "chasing the good life, one moment at a time. 🥂✨ #playboy #goodlife #style #vibes", "id": "ifeval:1122", "cat": "instruct", "key": "ifeval:1122", "ts": 1786926562.7988641}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\n    \"\"\" Check if in given list of numbers, are any two numbers closer to each other than\n   ", "id": "HumanEval/0", "cat": "code", "key": "HumanEval/0", "ts": 1786926570.8819647}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef separate_paren_groups(paren_string: str) -> List[str]:\n    \"\"\" Input to this function is a string containing multiple groups of nested parentheses. Your goal is", "id": "HumanEval/1", "cat": "code", "key": "HumanEval/1", "ts": 1786926581.268667}
+{"ok": true, "pred": "```python\ndef truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and de", "id": "HumanEval/2", "cat": "code", "key": "HumanEval/2", "ts": 1786926586.0093067}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for op in operations:\n        balance += op\n        if balance < 0:\n            return True\n    r", "id": "HumanEval/3", "cat": "code", "key": "HumanEval/3", "ts": 1786926589.086013}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    \"\"\" For a given list of input numbers, calculate Mean Absolute Deviation\n    around the mean of this", "id": "HumanEval/4", "cat": "code", "key": "HumanEval/4", "ts": 1786926596.7853174}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef intersperse(numbers: List[int], delimeter: int) -> List[int]:\n    \"\"\" Insert a number 'delimeter' between every two consecutive elements of input list `numbers'", "id": "HumanEval/5", "cat": "code", "key": "HumanEval/5", "ts": 1786926603.9298975}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef parse_nested_parens(paren_string: str) -> List[int]:\n    result = []\n    for group in paren_string.split():\n        depth = 0\n        max_depth = 0\n        for ", "id": "HumanEval/6", "cat": "code", "key": "HumanEval/6", "ts": 1786926609.216459}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    \"\"\" Filter an input list of strings only for ones that contain given substring\n    >>>", "id": "HumanEval/7", "cat": "code", "key": "HumanEval/7", "ts": 1786926614.6000302}
+{"ok": true, "pred": "```python\nfrom typing import List, Tuple\n\n\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\n    \"\"\" For a given list of integers, return a tuple consisting of a sum and a product of all the int", "id": "HumanEval/8", "cat": "code", "key": "HumanEval/8", "ts": 1786926622.2629793}
+{"ok": true, "pred": "```python\nfrom typing import List, Tuple\n\n\ndef rolling_max(numbers: List[int]) -> List[int]:\n    \"\"\" From a given list of integers, generate a list of rolling maximum element found until given moment\n", "id": "HumanEval/9", "cat": "code", "key": "HumanEval/9", "ts": 1786926630.6174126}
+{"ok": true, "pred": "```python\ndef is_palindrome(string: str) -> bool:\n    \"\"\" Test if given string is a palindrome \"\"\"\n    return string == string[::-1]\n\n\ndef make_palindrome(string: str) -> str:\n    \"\"\" Find the shortes", "id": "HumanEval/10", "cat": "code", "key": "HumanEval/10", "ts": 1786926643.6177964}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef string_xor(a: str, b: str) -> str:\n    \"\"\" Input are two strings a and b consisting only of 1s and 0s.\n    Perform binary XOR on these inputs and return result ", "id": "HumanEval/11", "cat": "code", "key": "HumanEval/11", "ts": 1786926650.0328197}
+{"ok": true, "pred": "```python\nfrom typing import List, Optional\n\n\ndef longest(strings: List[str]) -> Optional[str]:\n    \"\"\" Out of list of strings, return the longest one. Return the first one in case of multiple\n    str", "id": "HumanEval/12", "cat": "code", "key": "HumanEval/12", "ts": 1786926656.1300027}
+{"ok": true, "pred": "```python\ndef greatest_common_divisor(a: int, b: int) -> int:\n    \"\"\" Return a greatest common divisor of two integers a and b\n    >>> greatest_common_divisor(3, 5)\n    1\n    >>> greatest_common_divis", "id": "HumanEval/13", "cat": "code", "key": "HumanEval/13", "ts": 1786926661.2784312}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef all_prefixes(string: str) -> List[str]:\n    \"\"\" Return list of all prefixes from shortest to longest of the input string\n    >>> all_prefixes('abc')\n    ['a', '", "id": "HumanEval/14", "cat": "code", "key": "HumanEval/14", "ts": 1786926665.408497}
+{"ok": true, "pred": "```python\ndef string_sequence(n: int) -> str:\n    \"\"\" Return a string containing space-delimited numbers starting from 0 upto n inclusive.\n    >>> string_sequence(0)\n    '0'\n    >>> string_sequence(5)", "id": "HumanEval/15", "cat": "code", "key": "HumanEval/15", "ts": 1786926669.9070206}
+{"ok": true, "pred": "```python\ndef count_distinct_characters(string: str) -> int:\n    \"\"\" Given a string, find out how many distinct characters (regardless of case) does it consist of\n    >>> count_distinct_characters('xy", "id": "HumanEval/16", "cat": "code", "key": "HumanEval/16", "ts": 1786926673.9320018}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef parse_music(music_string: str) -> List[int]:\n    \"\"\" Input to this function is a string representing musical notes in a special ASCII format.\n    Your task is t", "id": "HumanEval/17", "cat": "code", "key": "HumanEval/17", "ts": 1786926685.317932}
+{"ok": true, "pred": "```python\ndef how_many_times(string: str, substring: str) -> int:\n    \"\"\" Find how many times a given substring can be found in the original string. Count overlaping cases.\n    >>> how_many_times('', ", "id": "HumanEval/18", "cat": "code", "key": "HumanEval/18", "ts": 1786926692.818693}
+{"ok": true, "pred": "```python\nfrom typing import List\n\n\ndef sort_numbers(numbers: str) -> str:\n    \"\"\" Input is a space-delimited string of numberals from 'zero' to 'nine'.\n    Valid choices are 'zero', 'one', 'two', 'th", "id": "HumanEval/19", "cat": "code", "key": "HumanEval/19", "ts": 1786926704.8305216}
+{"ok": true, "pred": "list_dir", "id": "tool:list /tmp", "cat": "tools", "key": "tool:list /tmp", "ts": 1786926707.2540252}
+{"ok": true, "pred": "list_dir", "id": "tool:list .", "cat": "tools", "key": "tool:list .", "ts": 1786926708.7079768}
+{"ok": true, "pred": "read_file", "id": "tool:read readme", "cat": "tools", "key": "tool:read readme", "ts": 1786926710.2043614}
+{"ok": true, "pred": "read_file", "id": "tool:read cfg", "cat": "tools", "key": "tool:read cfg", "ts": 1786926711.7399373}
+{"ok": true, "pred": "search", "id": "tool:search weather", "cat": "tools", "key": "tool:search weather", "ts": 1786926713.3221207}
+{"ok": true, "pred": "search", "id": "tool:search rust", "cat": "tools", "key": "tool:search rust", "ts": 1786926714.8698578}
+{"ok": true, "pred": "add", "id": "tool:add 2 3", "cat": "tools", "key": "tool:add 2 3", "ts": 1786926716.746184}
+{"ok": true, "pred": "add", "id": "tool:add 10 15", "cat": "tools", "key": "tool:add 10 15", "ts": 1786926718.7191594}
+{"ok": true, "pred": "write_file", "id": "tool:write note", "cat": "tools", "key": "tool:write note", "ts": 1786926720.7909834}
+{"ok": true, "pred": "write_file", "id": "tool:write log", "cat": "tools", "key": "tool:write log", "ts": 1786926722.9089546}
+{"ok": true, "pred": "list_dir", "id": "tool:list home", "cat": "tools", "key": "tool:list home", "ts": 1786926724.3855088}
+{"ok": true, "pred": "read_file", "id": "tool:read /etc/hosts", "cat": "tools", "key": "tool:read /etc/hosts", "ts": 1786926725.9253068}
+{"ok": true, "pred": "search", "id": "tool:search eval", "cat": "tools", "key": "tool:search eval", "ts": 1786926727.5152814}
+{"ok": true, "pred": "add", "id": "tool:add 100 1", "cat": "tools", "key": "tool:add 100 1", "ts": 1786926729.5029821}
+{"ok": true, "pred": "write_file", "id": "tool:write foo", "cat": "tools", "key": "tool:write foo", "ts": 1786926731.5714998}
+{"ok": true, "pred": "56", "id": "tool:no-tool math", "cat": "tools", "key": "tool:no-tool math", "ts": 1786926732.0831964}
+{"ok": true, "pred": "Paris", "id": "tool:no-tool capital", "cat": "tools", "key": "tool:no-tool capital", "ts": 1786926732.5299592}
+{"ok": true, "pred": "search", "id": "tool:search vs list", "cat": "tools", "key": "tool:search vs list", "ts": 1786926734.022292}
+{"ok": true, "pred": "read_file", "id": "tool:read not list", "cat": "tools", "key": "tool:read not list", "ts": 1786926735.4699717}
+{"ok": true, "pred": "add", "id": "tool:add not search", "cat": "tools", "key": "tool:add not search", "ts": 1786926737.4222128}
