@@ -1,0 +1,518 @@
+{
+  "gpu": "Quadro RTX 6000 Turing SM75 24GB",
+  "date": "2026-08-16",
+  "rows": [
+    {
+      "name": "q4_none",
+      "ok": true,
+      "gpu_after_load": "16099, 6638, 96",
+      "samples": [
+        {
+          "wall_s": 8.521,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 23.540772495353764,
+          "prompt_per_second": 20.356130503152656,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 196.501,
+            "prompt_per_token_ms": 49.12525,
+            "prompt_per_second": 20.356130503152656,
+            "predicted_n": 192,
+            "predicted_ms": 8156.062,
+            "predicted_per_token_ms": 42.47948958333333,
+            "predicted_per_second": 23.540772495353764
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "16103, 6634, 95"
+        },
+        {
+          "wall_s": 8.596,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 23.513830970091263,
+          "prompt_per_second": 19.97064315456279,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 200.294,
+            "prompt_per_token_ms": 50.0735,
+            "prompt_per_second": 19.97064315456279,
+            "predicted_n": 192,
+            "predicted_ms": 8165.407,
+            "predicted_per_token_ms": 42.52816145833334,
+            "predicted_per_second": 23.513830970091263
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "16103, 6634, 95"
+        }
+      ],
+      "tps_mean": 23.527301732722513
+    },
+    {
+      "name": "q4_mtp_n1",
+      "ok": true,
+      "gpu_after_load": "16669, 6068, 0",
+      "samples": [
+        {
+          "wall_s": 6.08,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 33.53511458354802,
+          "prompt_per_second": 19.64549700651739,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 203.609,
+            "prompt_per_token_ms": 50.90225,
+            "prompt_per_second": 19.64549700651739,
+            "predicted_n": 192,
+            "predicted_ms": 5725.342,
+            "predicted_per_token_ms": 29.819489583333333,
+            "predicted_per_second": 33.53511458354802,
+            "draft_n": 106,
+            "draft_n_accepted": 84
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "16671, 6066, 89"
+        },
+        {
+          "wall_s": 6.194,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 33.249228946917256,
+          "prompt_per_second": 19.601021213205208,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 204.071,
+            "prompt_per_token_ms": 51.01775,
+            "prompt_per_second": 19.601021213205208,
+            "predicted_n": 192,
+            "predicted_ms": 5774.57,
+            "predicted_per_token_ms": 30.075885416666665,
+            "predicted_per_second": 33.249228946917256,
+            "draft_n": 107,
+            "draft_n_accepted": 83
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "16671, 6066, 90"
+        }
+      ],
+      "tps_mean": 33.39217176523264
+    },
+    {
+      "name": "q4_mtp_n2",
+      "ok": true,
+      "gpu_after_load": "16821, 5916, 0",
+      "samples": [
+        {
+          "wall_s": 5.93,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 34.48135286151229,
+          "prompt_per_second": 20.38091938327338,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 196.262,
+            "prompt_per_token_ms": 49.0655,
+            "prompt_per_second": 20.38091938327338,
+            "predicted_n": 192,
+            "predicted_ms": 5568.227,
+            "predicted_per_token_ms": 29.001182291666666,
+            "predicted_per_second": 34.48135286151229,
+            "draft_n": 175,
+            "draft_n_accepted": 103
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "16821, 5916, 84"
+        },
+        {
+          "wall_s": 5.987,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 34.57295379432766,
+          "prompt_per_second": 19.448253060668826,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 205.674,
+            "prompt_per_token_ms": 51.4185,
+            "prompt_per_second": 19.448253060668826,
+            "predicted_n": 192,
+            "predicted_ms": 5553.474,
+            "predicted_per_token_ms": 28.924343750000002,
+            "predicted_per_second": 34.57295379432766,
+            "draft_n": 175,
+            "draft_n_accepted": 103
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "16821, 5916, 86"
+        }
+      ],
+      "tps_mean": 34.527153327919976
+    },
+    {
+      "name": "q4_mtp_n3",
+      "ok": true,
+      "gpu_after_load": "16971, 5766, 0",
+      "samples": [
+        {
+          "wall_s": 6.202,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 32.99291064832445,
+          "prompt_per_second": 19.11114083955242,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 209.302,
+            "prompt_per_token_ms": 52.3255,
+            "prompt_per_second": 19.11114083955242,
+            "predicted_n": 192,
+            "predicted_ms": 5819.432,
+            "predicted_per_token_ms": 30.309541666666664,
+            "predicted_per_second": 32.99291064832445,
+            "draft_n": 231,
+            "draft_n_accepted": 113
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "16975, 5762, 89"
+        },
+        {
+          "wall_s": 6.258,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 32.911523027009906,
+          "prompt_per_second": 19.13189046992706,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 209.075,
+            "prompt_per_token_ms": 52.26875,
+            "prompt_per_second": 19.13189046992706,
+            "predicted_n": 192,
+            "predicted_ms": 5833.823,
+            "predicted_per_token_ms": 30.38449479166667,
+            "predicted_per_second": 32.911523027009906,
+            "draft_n": 231,
+            "draft_n_accepted": 113
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "16975, 5762, 91"
+        }
+      ],
+      "tps_mean": 32.95221683766718
+    },
+    {
+      "name": "q4_mtp_n4",
+      "ok": true,
+      "gpu_after_load": "17121, 5616, 0",
+      "samples": [
+        {
+          "wall_s": 7.08,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 28.627358420938762,
+          "prompt_per_second": 19.749087839005437,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 202.541,
+            "prompt_per_token_ms": 50.63525,
+            "prompt_per_second": 19.749087839005437,
+            "predicted_n": 192,
+            "predicted_ms": 6706.871,
+            "predicted_per_token_ms": 34.93161979166667,
+            "predicted_per_second": 28.627358420938762,
+            "draft_n": 308,
+            "draft_n_accepted": 113
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "17123, 5614, 65"
+        },
+        {
+          "wall_s": 7.163,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 28.506432209180197,
+          "prompt_per_second": 19.47296422329648,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 205.413,
+            "prompt_per_token_ms": 51.35325,
+            "prompt_per_second": 19.47296422329648,
+            "predicted_n": 192,
+            "predicted_ms": 6735.322,
+            "predicted_per_token_ms": 35.079802083333334,
+            "predicted_per_second": 28.506432209180197,
+            "draft_n": 308,
+            "draft_n_accepted": 113
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "17123, 5614, 91"
+        }
+      ],
+      "tps_mean": 28.56689531505948
+    },
+    {
+      "name": "q4_mtp_n3_p70",
+      "ok": true,
+      "gpu_after_load": "16973, 5764, 0",
+      "samples": [
+        {
+          "wall_s": 7.186,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 28.20463402136971,
+          "prompt_per_second": 19.46737268338265,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 205.472,
+            "prompt_per_token_ms": 51.368,
+            "prompt_per_second": 19.46737268338265,
+            "predicted_n": 192,
+            "predicted_ms": 6807.392,
+            "predicted_per_token_ms": 35.45516666666666,
+            "predicted_per_second": 28.20463402136971,
+            "draft_n": 128,
+            "draft_n_accepted": 92
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "16973, 5764, 81"
+        },
+        {
+          "wall_s": 7.248,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 28.30440264663855,
+          "prompt_per_second": 18.475665239421527,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 216.501,
+            "prompt_per_token_ms": 54.12525,
+            "prompt_per_second": 18.475665239421527,
+            "predicted_n": 192,
+            "predicted_ms": 6783.397,
+            "predicted_per_token_ms": 35.330192708333335,
+            "predicted_per_second": 28.30440264663855,
+            "draft_n": 128,
+            "draft_n_accepted": 92
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "16978, 5759, 80"
+        }
+      ],
+      "tps_mean": 28.254518334004132
+    },
+    {
+      "name": "q4_plus_md_q4_n3",
+      "ok": true,
+      "gpu_after_load": "18197, 4540, 0",
+      "samples": [
+        {
+          "wall_s": 6.314,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 32.23972383989887,
+          "prompt_per_second": 19.428321635864684,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 205.885,
+            "prompt_per_token_ms": 51.47125,
+            "prompt_per_second": 19.428321635864684,
+            "predicted_n": 192,
+            "predicted_ms": 5955.386,
+            "predicted_per_token_ms": 31.017635416666668,
+            "predicted_per_second": 32.23972383989887,
+            "draft_n": 237,
+            "draft_n_accepted": 111
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "18199, 4538, 90"
+        },
+        {
+          "wall_s": 6.45,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 32.07071057169215,
+          "prompt_per_second": 18.51903293610008,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 215.994,
+            "prompt_per_token_ms": 53.9985,
+            "prompt_per_second": 18.51903293610008,
+            "predicted_n": 192,
+            "predicted_ms": 5986.771,
+            "predicted_per_token_ms": 31.181098958333333,
+            "predicted_per_second": 32.07071057169215,
+            "draft_n": 237,
+            "draft_n_accepted": 111
+          },
+          "text_head": "Speculative decoding in llama.cpp is a technique designed to accelerate text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the lar",
+          "gpu": "18199, 4538, 88"
+        }
+      ],
+      "tps_mean": 32.15521720579551
+    },
+    {
+      "name": "q5_none",
+      "ok": true,
+      "gpu_after_load": "18507, 4230, 0",
+      "samples": [
+        {
+          "wall_s": 9.482,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 21.047911953953307,
+          "prompt_per_second": 20.700933612105906,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 193.228,
+            "prompt_per_token_ms": 48.307,
+            "prompt_per_second": 20.700933612105906,
+            "predicted_n": 192,
+            "predicted_ms": 9122.045,
+            "predicted_per_token_ms": 47.51065104166667,
+            "predicted_per_second": 21.047911953953307
+          },
+          "text_head": "Speculative decoding in llama.cpp accelerates text generation by using a smaller, faster \"draft\" model to predict the next few tokens. Instead of waiting for the large, slower targ",
+          "gpu": "18509, 4228, 96"
+        },
+        {
+          "wall_s": 9.548,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 21.067797158810045,
+          "prompt_per_second": 18.307222657018762,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 218.493,
+            "prompt_per_token_ms": 54.62325,
+            "prompt_per_second": 18.307222657018762,
+            "predicted_n": 192,
+            "predicted_ms": 9113.435,
+            "predicted_per_token_ms": 47.465807291666664,
+            "predicted_per_second": 21.067797158810045
+          },
+          "text_head": "Speculative decoding in llama.cpp accelerates text generation by using a smaller, faster \"draft\" model to predict the next few tokens. Instead of waiting for the large, slower targ",
+          "gpu": "18511, 4226, 71"
+        }
+      ],
+      "tps_mean": 21.057854556381677
+    },
+    {
+      "name": "q5_mtp_n2",
+      "ok": true,
+      "gpu_after_load": "19269, 3468, 0",
+      "samples": [
+        {
+          "wall_s": 6.346,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 32.10311520604181,
+          "prompt_per_second": 19.234468166955182,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 207.96,
+            "prompt_per_token_ms": 51.99,
+            "prompt_per_second": 19.234468166955182,
+            "predicted_n": 192,
+            "predicted_ms": 5980.728,
+            "predicted_per_token_ms": 31.149625,
+            "predicted_per_second": 32.10311520604181,
+            "draft_n": 177,
+            "draft_n_accepted": 101
+          },
+          "text_head": "Speculative decoding in llama.cpp accelerates text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the large target model processing",
+          "gpu": "19269, 3468, 87"
+        },
+        {
+          "wall_s": 6.428,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 31.977812727602497,
+          "prompt_per_second": 19.327219489568133,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 206.962,
+            "prompt_per_token_ms": 51.7405,
+            "prompt_per_second": 19.327219489568133,
+            "predicted_n": 192,
+            "predicted_ms": 6004.163,
+            "predicted_per_token_ms": 31.271682291666664,
+            "predicted_per_second": 31.977812727602497,
+            "draft_n": 177,
+            "draft_n_accepted": 101
+          },
+          "text_head": "Speculative decoding in llama.cpp accelerates text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the large target model processing",
+          "gpu": "19269, 3468, 86"
+        }
+      ],
+      "tps_mean": 32.04046396682215
+    },
+    {
+      "name": "q5_mtp_n3",
+      "ok": true,
+      "gpu_after_load": "19419, 3318, 0",
+      "samples": [
+        {
+          "wall_s": 7.223,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 28.00599503331182,
+          "prompt_per_second": 17.70914500247928,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 225.872,
+            "prompt_per_token_ms": 56.468,
+            "prompt_per_second": 17.70914500247928,
+            "predicted_n": 192,
+            "predicted_ms": 6855.675,
+            "predicted_per_token_ms": 35.706640625,
+            "predicted_per_second": 28.00599503331182,
+            "draft_n": 253,
+            "draft_n_accepted": 105
+          },
+          "text_head": "Speculative decoding in llama.cpp accelerates text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the large target model processing",
+          "gpu": "19423, 3314, 79"
+        },
+        {
+          "wall_s": 7.255,
+          "completion_tokens": 192,
+          "prompt_tokens": 26,
+          "predicted_per_second": 28.11819836158773,
+          "prompt_per_second": 18.873889389571232,
+          "timings": {
+            "cache_n": 22,
+            "prompt_n": 4,
+            "prompt_ms": 211.933,
+            "prompt_per_token_ms": 52.98325,
+            "prompt_per_second": 18.873889389571232,
+            "predicted_n": 192,
+            "predicted_ms": 6828.318,
+            "predicted_per_token_ms": 35.56415625,
+            "predicted_per_second": 28.11819836158773,
+            "draft_n": 250,
+            "draft_n_accepted": 106
+          },
+          "text_head": "Speculative decoding in llama.cpp accelerates text generation by leveraging a smaller, faster \"draft\" model to predict upcoming tokens. Instead of the large target model processing",
+          "gpu": "19423, 3314, 84"
+        }
+      ],
+      "tps_mean": 28.062096697449775
+    }
+  ]
+}

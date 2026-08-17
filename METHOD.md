@@ -31,7 +31,7 @@ Quote **tg128** as decode and **pp512** as prefill. Do not quote HTTP smoke, ngr
 
 | Family | Binary | Commit | Notes |
 |---|---|---|---|
-| Qwen3.8-27B (Aug 14–15) | `C:/Users/Vic/llama-cpp-mtp/build/bin/Release/llama-bench.exe` | `dd1ea52` (519) | pin for dense 27B |
+| Qwen3.8-27B (Aug 14–16) | `C:/Users/Vic/llama-cpp-mtp/build/bin/Release/llama-bench.exe` | `dd1ea52` (519) | pin for dense 27B + AEON Ultimate bake |
 | Nemotron 3.5 Lightning (Aug 11) | `C:/Users/Vic/llama-native/llama-bench.exe` | `38406d5` (537) | SM75 Q2_0-capable |
 | Ternary-Bonsai 27B (Jul 14) | PrismML `llama.cpp` `prism-b9591-62061f9` | Prism CUDA 12.4 | Q2_0 ternary |
 | Ornith Aeon 35B | `llama-cpp-mtp` serve | MTP on | API `predicted_per_second`, not llama-bench |
@@ -51,4 +51,5 @@ Hermes tool-stop via [hermes-agentic-bench](https://github.com/vcruz305/hermes-a
 - Ada or Blackwell numbers in a Turing table
 - Balto / SGLang / NVFP4 (this card has no kernels)
 - Speculative ngram scores on a repeated prefix
+- HTTP `predicted_per_second` mixed into the llama-bench table (MTP rows stay in family notes)
 - Empty “thinking on” or VRAM rows we did not measure

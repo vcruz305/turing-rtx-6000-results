@@ -19,7 +19,8 @@ This repo is the scoreboard. Sister recipe packs stay model-specific:
 5. **[Nemotron 3.5 Lightning 30B-A3B](#nemotron-35-lightning-30b-a3b-moe)** — MoE that actually uses the 24 GB well.
 6. **[Muse Glimmer 30B](#muse-glimmer-30b)** — stock vs Hermes SFT on the same endpoint.
 7. **[Bonsai / Ornith](#bonsai--ornith)** — ternary 27B and MTP 35B.
-8. **[How to measure](METHOD.md)** — command shape, builds, what we refuse to quote.
+8. **[AEON Ultimate](#qwen38-27b-aeon-ultimate)** — uncensored bake + `draft-mtp`.
+9. **[How to measure](METHOD.md)** — command shape, builds, what we refuse to quote.
 
 **Jump to:** [Decode table](#cross-model-decode) · [Picks](#what-to-run) · [Agentic](#agentic--hermes) · [Method](METHOD.md) · [Contribute](CONTRIBUTING.md)
 
@@ -38,9 +39,11 @@ This repo is the scoreboard. Sister recipe packs stay model-specific:
 | Ornith Aeon 35B | MTP IQ4_XS | ~19.2 GB | **35.4** | 95.7 (48-tok API) | serve + MTP, **not** llama-bench, 2026-07-14 |
 | Ternary-Bonsai 27B | Q2_0 | 6.66 GiB | **32.18 ± 0.07** | 755 ± 35 | Prism `62061f9`, 2026-07-14 |
 | Qwen3.8-27B | Q2_K | 9.97 GiB | **28.46** | — | `dd1ea52`, fa on, 2026-08-15 |
+| Qwen3.8-27B AEON Ultimate bake | Q4_K_M | 15.65 GiB | **24.42 ± 0.05** | 721 ± 12 | `dd1ea52`, fa on, 2026-08-16 |
 | Qwen3.8-27B | Q4_K_M | 15.40 GiB | **24.36** | 722 | `dd1ea52`, fa on, 2026-08-15 sweep |
 | Qwen3.8-27B Uncensored-Aggressive (Kitkat) | Q4_K_M | 15.65 GiB | **24.18 ± 0.07** | 700 ± 10 | same binary, 2026-08-15 |
 | Qwen3.8-27B Uncensored-Aggressive (Kitkat) | Q5_K_M | 18.18 GiB | **21.68 ± 0.04** | 691 ± 9 | same |
+| Qwen3.8-27B AEON Ultimate bake | Q5_K_M | 18.18 GiB | **21.72 ± 0.01** | 693 ± 11 | `dd1ea52`, 2026-08-16 |
 | Qwen3.8-27B | Q6_K | 20.56 GiB | **17.95–18.01** | 650–667 | `dd1ea52`, 2026-08-14/15 |
 
 MoE 3.5B-active (Nemotron) is ~5–6× a dense 27B Q4 on this card. That is architecture, not a flag win.
@@ -55,6 +58,7 @@ Raw JSON / logs live under [`results/`](results/).
 | Best Nemotron *agent* | **MXFP4_MOE** | Only Nemotron quant at **6/6** simulated + **3/3** native. ~106 tg. |
 | Daily dense Qwen 3.8 27B | **Q4_K_M** + `-fa on -b 512 -ub 512` | 24.36 tg. Q6 is 18 tg. Q8 does **not** `-ngl 99`. |
 | Abliterated Qwen that still tools | Kitkat **Q5_K_M** | 18/20 loop-gate vs stock 16–17/20. Q6 Kitkat does not fit. |
+| AEON Ultimate + 256k | bake **Q4_K_M** + `draft-mtp n-max 2` | llama-bench 24.42 tg. HTTP MTP **34.5** tok/s. Fits `-c 262144`. Loop-gate **14/20**. |
 | Hermes-tuned Muse | **SFT merged GGUF** (not base, not `--lora`) | Loop-gate **16/20** vs stock **9/20** (2026-08-14). |
 | Smallest dense 27B | Ternary-Bonsai Q2_0 | 32 tg, 6.66 GiB, ~9 GB VRAM. |
 
@@ -81,6 +85,7 @@ Scripted loop-gate is 20 tasks against `llama-server`. Native is the real Hermes
 | Muse Glimmer 30B stock | loop-gate 20 | 9/20 then 7/20 | 4.7 / 5.7 | two sittings |
 | Muse Glimmer 30B Hermes SFT | native 7 | **7/7** | 1.43 | `results_muse_native_ft_v2_20260814.json` |
 | Muse Glimmer 30B stock | native 5 | 4/5 | 2.8 | |
+| Qwen3.8-27B AEON Ultimate Q4 bake + MTP | loop-gate 20 | **14/20** | 3.2 | 2026-08-16, 3 HIT_CAP, 256k serve |
 | Qwen3.8-27B Kitkat Q5 | loop-gate 20 | **18/20** | 2.05 | 2026-08-15 |
 | Qwen3.8-27B stock Q6 | loop-gate 20 | 17/20 then 16/20 | 1.6 / 2.4 | sealed vs rerun |
 | Qwen3.8-27B Blackfrost Q6 | loop-gate 20 | 15/20 | 3.85 | 291-tok baked prompt, 1 HIT_CAP |
@@ -104,6 +109,24 @@ Bandwidth ceiling on this card is `file_bytes / 672e9`. Q4 sits at **60%** (24.3
 Challengers (same card, same `dd1ea52`): Blackfrost Q6 ties stock Q6 on speed and loses the gate. Kitkat is 27.32B; its Q6 does not fit 24 GB.
 
 Detail: [results/qwen3.8-27b/turing-speed-sweep-20260815.md](results/qwen3.8-27b/turing-speed-sweep-20260815.md), [challenger-compare-20260815.md](results/qwen3.8-27b/challenger-compare-20260815.md).
+
+## Qwen3.8-27B AEON Ultimate
+
+Uncensored bake files from `F:/qwen38-27b-aeon/gguf/bake/`. Same `dd1ea52` binary as the stock 27B rows.
+
+F16 bake is 51 GB — skip.
+
+`--spec-type draft-mtp` uses MTP heads **in the bake file**. Best setting on this card: `--spec-draft-n-max 2`. Separate `-md mtp-Q4_0` was slower (32.2 HTTP tok/s) and used more VRAM. n-max 3/4 and `--spec-draft-p-min 0.70` were slower than n-max 2.
+
+HTTP `timings.predicted_per_second` (not llama-bench): Q4 none 23.53 → Q4 MTP n-max 2 **34.53** (1.47×). Q5 MTP n-max 2 is 32.04.
+
+That Q4 + MTP command **fits `-c 262144`** with `-ctk q4_0 -ctv q4_0` (22520 / 23040 MiB).
+
+sixcat `--limit 20 --max-minutes 30`: overall **80.0** (knowledge 90, math 35, truth 80, instruct 75, code 100, tools 100).
+
+Loop-gate: **14/20**, mean 3.2 tools, 3 HIT_CAP. Worse stop-behavior than Kitkat Q5 (18/20). Native Hermes CLI not run.
+
+Raw: [results/qwen3.8-27b-aeon-ultimate/NOTES.md](results/qwen3.8-27b-aeon-ultimate/NOTES.md).
 
 ## Nemotron 3.5 Lightning 30B-A3B (MoE)
 
@@ -148,6 +171,7 @@ Raw: [results/ternary-bonsai-27b/ternary-bonsai-27b-tps-2026-07-14.md](results/t
 | Thing | On this card |
 |---|---|
 | Qwen3.8-27B Q8_0 (26.6 GiB) | no `-ngl 99` |
+| AEON Ultimate F16 bake (51 GB) | no 24 GB full-offload |
 | Kitkat Uncensored Q6 (27.3B mixed Q6+Q8) | no `-ngl 99` |
 | Nemotron Q8_0 (31.28 GiB) | no full offload |
 | NVFP4 / FlashInfer / Balto | no kernels (SM75) |

@@ -1,0 +1,60 @@
+I measured AEON Ultimate Qwen3.8 27B (uncensored bake) on my 2018 Quadro RTX 6000 (Turing, 24 GB).
+
+llama-bench Q4_K_M is 24.42 tg128. Same class as stock Q4.
+
+Turn on the baked MTP heads (`--spec-type draft-mtp --spec-draft-n-max 2`) and HTTP decode goes 23.5 → 34.5 tok/s. n-max 3/4 and a separate -md draft were slower.
+
+That Q4 + MTP command also holds 256k context (q4 KV). 22520 / 23040 MiB.
+
+# Full Results
+
+llama-bench dd1ea52, -ngl 99 -fa on -p 512 -n 128
+
+Q4_K_M 15.65 GiB  tg128 24.42 ± 0.05  pp512 721
+Q5_K_M 18.18 GiB  tg128 21.72 ± 0.01  pp512 693
+F16 bake 51 GB    does not fit
+
+HTTP MTP sweep (greedy 192 tok, not llama-bench):
+
+Q4 none                 23.53
+Q4 draft-mtp n-max 1    33.39
+Q4 draft-mtp n-max 2    34.53   ← pick
+Q4 draft-mtp n-max 3    32.95
+Q4 draft-mtp n-max 4    28.57
+Q4 + separate mtp-Q4_0  32.16
+Q5 draft-mtp n-max 2    32.04
+
+sixcat --limit 20 --max-minutes 30: overall 80.0
+knowledge 90 / math 35 / truth 80 / instruct 75 / code 100 / tools 100
+
+hermes-agentic-bench loop-gate 20: 14/20, mean 3.2 tools, 3 HIT_CAP, 0 parse-fail
+Kitkat Q5 on this card was 18/20. This bake is faster with MTP. It is not the better tool-stopper.
+
+# Recommendation
+
+Want 256k + MTP on this 24 GB card: bake Q4_K_M, draft-mtp, n-max 2, KV q4_0.
+Want tool-stop: still Kitkat Q5.
+
+# Benchmark Method
+
+Quadro RTX 6000, Turing SM75, 24 GB, driver 582.08
+llama-cpp-mtp build dd1ea52 (519)
+llama-bench for the table. HTTP timings.predicted_per_second for MTP only.
+sixcat thinking off. Loop-gate against llama-server /v1. No Hermes -Q scores.
+
+# Resources
+
+https://github.com/vcruz305/turing-rtx-6000-results
+notes: results/qwen3.8-27b-aeon-ultimate/NOTES.md
+
+# Copy-Paste Launch Command
+
+llama-server -m Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED-Q4_K_M.gguf -a qwen38-aeon-ult --host 127.0.0.1 --port 8085 -ngl 99 -fa on -c 262144 -np 1 -b 512 -ub 512 -ctk q4_0 -ctv q4_0 --jinja --reasoning off --spec-type draft-mtp --spec-draft-n-max 2
+
+# Takeaway
+
+On Turing 24 GB the bake does not magically beat stock Q4 in llama-bench. The baked MTP heads do, if you keep n-max at 2.
+
+# What Should I Benchmark Next?
+
+Same MTP n-max 2 recipe on Ada 48 GB, or a native Hermes battery on this bake without retargeting the daily provider?
