@@ -57,7 +57,8 @@ Raw JSON / logs live under [`results/`](results/).
 |---|---|---|
 | Fastest usable 30B-class chat | Nemotron mixed **2.47 bpw** | 138 tg, 9 GiB. Experimental. Failed an unsafe-delete agentic case. |
 | Best Nemotron *agent* | **MXFP4_MOE** | Only Nemotron quant at **6/6** simulated + **3/3** native. ~106 tg. |
-| Daily dense Qwen 3.8 27B | official MTP **Q4_K_M** + `draft-mtp n-max 2` | llama-bench 24.40 tg. HTTP MTP **35.81**. Old no-MTP Q4 was 24.36. |
+| Daily dense Qwen 3.8 27B | official MTP **Q4_K_M** + `draft-mtp n-max 2` | HTTP **35.81**. Quality pick. |
+| Fastest Qwen 3.8 27B | official MTP **Q2_K** + `draft-mtp n-max 1` | HTTP **36.15**. DSpark sidecar on this card is a **loss** (16–25 tok/s). |
 | Abliterated Qwen that still tools | Kitkat **Q5_K_M** | 18/20 loop-gate vs stock 16–17/20. Q6 Kitkat does not fit. |
 | AEON Ultimate + 256k | bake **Q4_K_M** + `draft-mtp n-max 2` | llama-bench 24.42 tg. HTTP MTP **34.53**. Fits `-c 262144`. Loop-gate **14/20**. |
 | Hermes-tuned Muse | **SFT merged GGUF** (not base, not `--lora`) | Loop-gate **16/20** vs stock **9/20** (2026-08-14). |
